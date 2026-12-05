@@ -1,0 +1,809 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<archimate:model xmlns:archimate="http://www.archimatetool.com/archimate" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="resumo-diogo" name="Diogo Pinto | Atribuições no catálogo MARIA v0.1" version="5.0.0">
+  <folder id="res-0" type="strategy" name="Strategy"/>
+  <folder id="res-1" type="business" name="Business"/>
+  <folder id="res-2" type="application" name="Application"/>
+  <folder id="res-3" type="technology" name="Technology &amp; Physical"/>
+  <folder id="res-4" type="motivation" name="Motivation">
+    <folder id="res-13" name="Principal">
+      <element id="res-18" name="US-03" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero selecionar um elemento no modelo e ver de imediato destacados os elementos afetados, distinguindo os diretos dos indiretos, para explorar a propagação de uma alteração sem ter de formular uma consulta.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="selecionar um elemento no modelo e ver de imediato destacados os elementos afetados, distinguindo os diretos dos indiretos"/>
+        <property key="Para…" value="explorar a propagação de uma alteração sem ter de formular uma consulta"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-21" name="US-05" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero comparar o modelo antes e depois de uma alteração (elementos acrescentados, retirados e modificados), para rever com clareza o que a alteração muda no modelo.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="comparar o modelo antes e depois de uma alteração (elementos acrescentados, retirados e modificados)"/>
+        <property key="Para…" value="rever com clareza o que a alteração muda no modelo"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-01; US-41"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-24" name="US-04" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero ver o resultado de uma análise de impacto agregado por sistema, subsistema e serviço, e não só por função, para reconhecer o alcance da alteração nos termos em que a organização a gere.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="ver o resultado de uma análise de impacto agregado por sistema, subsistema e serviço, e não só por função"/>
+        <property key="Para…" value="reconhecer o alcance da alteração nos termos em que a organização a gere"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02; US-45"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-30" name="US-08" xsi:type="archimate:Requirement">
+        <documentation>Como gestor, quero consultar uma vista simplificada de uma função ou de um ramo, com poucos níveis e nomes em linguagem corrente, e aprofundar só quando precisar, para perceber o que a função faz e com quem se relaciona sem conhecer a notação SADT.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="gestor"/>
+        <property key="Quero…" value="consultar uma vista simplificada de uma função ou de um ramo, com poucos níveis e nomes em linguagem corrente, e aprofundar só quando precisar"/>
+        <property key="Para…" value="perceber o que a função faz e com quem se relaciona sem conhecer a notação SADT"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-33" name="US-11" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero partilhar com outra equipa uma vista do modelo (mesma seleção, nível, filtros e versão) através de uma ligação estável, para discutir a mesma alteração sobre os mesmos elementos, como referência comum.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="partilhar com outra equipa uma vista do modelo (mesma seleção, nível, filtros e versão) através de uma ligação estável"/>
+        <property key="Para…" value="discutir a mesma alteração sobre os mesmos elementos, como referência comum"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-37"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-36" name="US-13" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero usar o MARIA sem formação específica em SADT ou FMM, para que todos os intervenientes no processo de gestão de alterações possam participar na análise.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="usar o MARIA sem formação específica em SADT ou FMM"/>
+        <property key="Para…" value="que todos os intervenientes no processo de gestão de alterações possam participar na análise"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Qualidade"/>
+        <property key="Depende de" value="US-08; US-10; US-12"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-39" name="US-16" xsi:type="archimate:Requirement">
+        <documentation>Como colaborador da NAV, quero percorrer o MARIA a partir de um serviço ou de uma unidade até às funções, flows, papéis e equipamentos envolvidos, com as definições ao lado, para compreender o negócio da NAV e a forma de trabalhar.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="colaborador da NAV"/>
+        <property key="Quero…" value="percorrer o MARIA a partir de um serviço ou de uma unidade até às funções, flows, papéis e equipamentos envolvidos, com as definições ao lado"/>
+        <property key="Para…" value="compreender o negócio da NAV e a forma de trabalhar"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-45"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-42" name="US-09" xsi:type="archimate:Requirement">
+        <documentation>Como engenheiro de sistemas, quero descer na mesma vista até às funções folha e aos flow edges, vendo para cada ligação a origem, o destino, o tipo (Input, Control, Enabler) e o flow a que pertence, para chegar a uma conclusão detalhada sobre cada ligação.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="engenheiro de sistemas"/>
+        <property key="Quero…" value="descer na mesma vista até às funções folha e aos flow edges, vendo para cada ligação a origem, o destino, o tipo (Input, Control, Enabler) e o flow a que pertence"/>
+        <property key="Para…" value="chegar a uma conclusão detalhada sobre cada ligação"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-43"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-45" name="US-12" xsi:type="archimate:Requirement">
+        <documentation>Como colaborador da NAV, quero pesquisar e navegar o MARIA de forma interativa, por nome, código, equipamento ou papel, para encontrar depressa o que procuro sem conhecer a estrutura do modelo.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="colaborador da NAV"/>
+        <property key="Quero…" value="pesquisar e navegar o MARIA de forma interativa, por nome, código, equipamento ou papel"/>
+        <property key="Para…" value="encontrar depressa o que procuro sem conhecer a estrutura do modelo"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-48" name="US-15" xsi:type="archimate:Requirement">
+        <documentation>Como gestor, quero filtrar qualquer vista por serviço e por subsistema, para ver apenas a parte do modelo relevante para a minha área.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="gestor"/>
+        <property key="Quero…" value="filtrar qualquer vista por serviço e por subsistema"/>
+        <property key="Para…" value="ver apenas a parte do modelo relevante para a minha área"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-45"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-51" name="US-17" xsi:type="archimate:Requirement">
+        <documentation>Como responsável de unidade operacional, quero obter o modelo da minha unidade (funções herdadas, filtradas, especializadas e acrescentadas), com a origem de cada elemento, para analisar falhas e alterações com o modelo da unidade.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="responsável de unidade operacional"/>
+        <property key="Quero…" value="obter o modelo da minha unidade (funções herdadas, filtradas, especializadas e acrescentadas), com a origem de cada elemento"/>
+        <property key="Para…" value="analisar falhas e alterações com o modelo da unidade"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-57" name="US-21" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero comparar lado a lado os resultados de duas ou mais simulações (por exemplo, com e sem um equipamento redundante), para explorar alternativas «what-if» e perceber as consequências de cada uma.</documentation>
+        <property key="Épico" value="E3 · Cenários, simulação e estados"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="comparar lado a lado os resultados de duas ou mais simulações (por exemplo, com e sem um equipamento redundante)"/>
+        <property key="Para…" value="explorar alternativas «what-if» e perceber as consequências de cada uma"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-20"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-60" name="US-22" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero aceder às análises de impacto e às simulações numa interface pensada para o trabalho de avaliação de segurança, para não ter de reconstruir a análise noutras ferramentas.</documentation>
+        <property key="Épico" value="E3 · Cenários, simulação e estados"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="aceder às análises de impacto e às simulações numa interface pensada para o trabalho de avaliação de segurança"/>
+        <property key="Para…" value="não ter de reconstruir a análise noutras ferramentas"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02; US-20"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-66" name="US-28" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero um catálogo de métricas de resiliência e segurança calculadas sobre o modelo (por exemplo, funções sem enabler alternativo ou dependentes de um único flow), cada uma com significado acordado, para avaliar a resiliência e a segurança e acompanhar o efeito das melhorias.</documentation>
+        <property key="Épico" value="E4 · Lógica de flows, risco e métricas"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="um catálogo de métricas de resiliência e segurança calculadas sobre o modelo (por exemplo, funções sem enabler alternativo ou dependentes de um único flow), cada uma com significado acordado"/>
+        <property key="Para…" value="avaliar a resiliência e a segurança e acompanhar o efeito das melhorias"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-27"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-69" name="US-30" xsi:type="archimate:Requirement">
+        <documentation>Como gestão de topo, quero um painel de indicadores sobre o modelo e o que ele mostra (cobertura, pendências, alterações em análise, métricas de resiliência), para supervisionar o risco e as alterações com uma base objetiva.</documentation>
+        <property key="Épico" value="E4 · Lógica de flows, risco e métricas"/>
+        <property key="Como… (papel)" value="gestão de topo"/>
+        <property key="Quero…" value="um painel de indicadores sobre o modelo e o que ele mostra (cobertura, pendências, alterações em análise, métricas de resiliência)"/>
+        <property key="Para…" value="supervisionar o risco e as alterações com uma base objetiva"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-28; US-34; US-35"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-75" name="US-33" xsi:type="archimate:Requirement">
+        <documentation>Como especialista operacional, quero rever uma extensão proposta (por exemplo, novas subfunções da F-10.7) no seu contexto, vendo o que muda face ao modelo validado, para validar a extensão com rapidez e confiança.</documentation>
+        <property key="Épico" value="E5 · Cobertura e evolução do modelo"/>
+        <property key="Como… (papel)" value="especialista operacional"/>
+        <property key="Quero…" value="rever uma extensão proposta (por exemplo, novas subfunções da F-10.7) no seu contexto, vendo o que muda face ao modelo validado"/>
+        <property key="Para…" value="validar a extensão com rapidez e confiança"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-05; US-32"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-81" name="US-40" xsi:type="archimate:Requirement">
+        <documentation>Como especialista operacional, quero comentar e propor correções diretamente sobre um elemento do modelo e acompanhar a resposta, para que a revisão e a validação deixem de depender de comentários recolhidos em ficheiro.</documentation>
+        <property key="Épico" value="E6 · Manutenção, versões e rastreabilidade"/>
+        <property key="Como… (papel)" value="especialista operacional"/>
+        <property key="Quero…" value="comentar e propor correções diretamente sobre um elemento do modelo e acompanhar a resposta"/>
+        <property key="Para…" value="que a revisão e a validação deixem de depender de comentários recolhidos em ficheiro"/>
+        <property key="Diogo · Visualização" value="Principal"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-38"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+    </folder>
+    <folder id="res-85" name="Contributo">
+      <element id="res-90" name="US-01" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero descrever uma alteração proposta diretamente sobre os elementos do modelo (funções, flows, equipamentos ou papéis acrescentados, retirados ou modificados), antes de ela ser implementada, para que a análise de impacto parta de uma descrição clara e sem ambiguidade.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="descrever uma alteração proposta diretamente sobre os elementos do modelo (funções, flows, equipamentos ou papéis acrescentados, retirados ou modificados), antes de ela ser implementada"/>
+        <property key="Para…" value="que a análise de impacto parta de uma descrição clara e sem ambiguidade"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-93" name="US-07" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero ver também os impactos que saem do sistema funcional para entidades externas (as representadas em F-0 Exterior: aeronaves, outros prestadores, aeródromos, autoridades), para perceber as consequências de uma alteração fora da NAV.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="ver também os impactos que saem do sistema funcional para entidades externas (as representadas em F-0 Exterior: aeronaves, outros prestadores, aeródromos, autoridades)"/>
+        <property key="Para…" value="perceber as consequências de uma alteração fora da NAV"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-96" name="US-02" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero obter, para uma alteração proposta, a lista das funções, flows e interfaces internas que ela pode afetar, com o caminho que liga cada elemento à alteração, para perceber o que será afetado antes de implementar a alteração e avaliar se ela é viável.</documentation>
+        <property key="Épico" value="E1 · Análise de impacto de alterações"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="obter, para uma alteração proposta, a lista das funções, flows e interfaces internas que ela pode afetar, com o caminho que liga cada elemento à alteração"/>
+        <property key="Para…" value="perceber o que será afetado antes de implementar a alteração e avaliar se ela é viável"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-01"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-102" name="US-10" xsi:type="archimate:Requirement">
+        <documentation>Como colaborador da NAV, quero encontrar sempre os mesmos termos para funções e flows, com definição, e um dicionário que relacione a terminologia técnica com a de gestão, para que perfis diferentes interpretem da mesma forma o que consultam e falem uma linguagem comum.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="colaborador da NAV"/>
+        <property key="Quero…" value="encontrar sempre os mesmos termos para funções e flows, com definição, e um dicionário que relacione a terminologia técnica com a de gestão"/>
+        <property key="Para…" value="que perfis diferentes interpretem da mesma forma o que consultam e falem uma linguagem comum"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Conteúdo do modelo"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-105" name="US-18" xsi:type="archimate:Requirement">
+        <documentation>Como gestor, quero obter, com apoio de GenAI, um resumo em linguagem natural de uma função, da sua vizinhança ou do impacto de uma alteração, com indicação dos elementos do modelo em que se baseia, para perceber depressa o essencial sem perder a ligação ao modelo.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="gestor"/>
+        <property key="Quero…" value="obter, com apoio de GenAI, um resumo em linguagem natural de uma função, da sua vizinhança ou do impacto de uma alteração, com indicação dos elementos do modelo em que se baseia"/>
+        <property key="Para…" value="perceber depressa o essencial sem perder a ligação ao modelo"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-108" name="US-14" xsi:type="archimate:Requirement">
+        <documentation>Como engenheiro de sistemas, quero uma vista centrada num equipamento ou num papel, com as funções que dele dependem, o tipo de dependência (única, alternativa, conjunta) e o contexto em que atua, para avaliar a parte técnica de uma alteração ou de uma falha.</documentation>
+        <property key="Épico" value="E2 · Compreensão, vistas e comunicação"/>
+        <property key="Como… (papel)" value="engenheiro de sistemas"/>
+        <property key="Quero…" value="uma vista centrada num equipamento ou num papel, com as funções que dele dependem, o tipo de dependência (única, alternativa, conjunta) e o contexto em que atua"/>
+        <property key="Para…" value="avaliar a parte técnica de uma alteração ou de uma falha"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-114" name="US-19" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero definir um cenário sobre o modelo funcional: a situação concreta (unidade, setores abertos, enablers em serviço e respetivas quantidades, condições), para estudar o sistema nas condições em que uma falha ou alteração acontece, sem alterar o modelo.</documentation>
+        <property key="Épico" value="E3 · Cenários, simulação e estados"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="definir um cenário sobre o modelo funcional: a situação concreta (unidade, setores abertos, enablers em serviço e respetivas quantidades, condições)"/>
+        <property key="Para…" value="estudar o sistema nas condições em que uma falha ou alteração acontece, sem alterar o modelo"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-117" name="US-23" xsi:type="archimate:Requirement">
+        <documentation>Como engenheiro de manutenção, quero registar e consultar a linha de vida dos equipamentos e sistemas (manutenções, avarias, entradas e saídas de serviço, planeadas e verificadas), ligada às funções que habilitam, para conhecer o estado do sistema funcional numa data e alimentar análises de disponibilidade e de impacto.</documentation>
+        <property key="Épico" value="E3 · Cenários, simulação e estados"/>
+        <property key="Como… (papel)" value="engenheiro de manutenção"/>
+        <property key="Quero…" value="registar e consultar a linha de vida dos equipamentos e sistemas (manutenções, avarias, entradas e saídas de serviço, planeadas e verificadas), ligada às funções que habilitam"/>
+        <property key="Para…" value="conhecer o estado do sistema funcional numa data e alimentar análises de disponibilidade e de impacto"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Hipótese IST"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-120" name="US-20" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero simular a falha ou a degradação de um equipamento, flow ou função num cenário e ver como os efeitos se propagam pelo modelo, para avaliar as consequências da falha e apoiar a avaliação de segurança.</documentation>
+        <property key="Épico" value="E3 · Cenários, simulação e estados"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="simular a falha ou a degradação de um equipamento, flow ou função num cenário e ver como os efeitos se propagam pelo modelo"/>
+        <property key="Para…" value="avaliar as consequências da falha e apoiar a avaliação de segurança"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-19; US-24"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-126" name="US-25" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero classificar cada input, control e enabler de uma função pelo efeito que a sua perda tem (impede, degrada, sem efeito), para distinguir os componentes que condicionam de facto a função daqueles cuja alteração não tem impacto relevante.</documentation>
+        <property key="Épico" value="E4 · Lógica de flows, risco e métricas"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="classificar cada input, control e enabler de uma função pelo efeito que a sua perda tem (impede, degrada, sem efeito)"/>
+        <property key="Para…" value="distinguir os componentes que condicionam de facto a função daqueles cuja alteração não tem impacto relevante"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Conteúdo do modelo"/>
+        <property key="Depende de" value="US-24"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-129" name="US-27" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero aplicar algoritmos de grafos ao modelo (caminhos, pontos únicos de falha, cortes mínimos, centralidade), para identificar dependências críticas que apoiem a análise de risco.</documentation>
+        <property key="Épico" value="E4 · Lógica de flows, risco e métricas"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="aplicar algoritmos de grafos ao modelo (caminhos, pontos únicos de falha, cortes mínimos, centralidade)"/>
+        <property key="Para…" value="identificar dependências críticas que apoiem a análise de risco"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-132" name="US-26" xsi:type="archimate:Requirement">
+        <documentation>Como interveniente na gestão de alterações, quero que a análise de impacto use a lógica dos flows e as redundâncias, e não só a conectividade, para identificar os elementos que seriam de facto afetados, e não todos os que estão ligados.</documentation>
+        <property key="Épico" value="E4 · Lógica de flows, risco e métricas"/>
+        <property key="Como… (papel)" value="interveniente na gestão de alterações"/>
+        <property key="Quero…" value="que a análise de impacto use a lógica dos flows e as redundâncias, e não só a conectividade"/>
+        <property key="Para…" value="identificar os elementos que seriam de facto afetados, e não todos os que estão ligados"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-02; US-24"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-138" name="US-35" xsi:type="archimate:Requirement">
+        <documentation>Como modelador do MARIA, quero ver o que está provisório ou incompleto no modelo (flow edges entre funções que não são folhas, definições «TBD», funções sem enabler ou sem control), para priorizar o trabalho de completar o modelo.</documentation>
+        <property key="Épico" value="E5 · Cobertura e evolução do modelo"/>
+        <property key="Como… (papel)" value="modelador do MARIA"/>
+        <property key="Quero…" value="ver o que está provisório ou incompleto no modelo (flow edges entre funções que não são folhas, definições «TBD», funções sem enabler ou sem control)"/>
+        <property key="Para…" value="priorizar o trabalho de completar o modelo"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-144" name="US-37" xsi:type="archimate:Requirement">
+        <documentation>Como avaliador de segurança (AVS), quero saber com que versão do modelo foi feita cada análise e consultar o modelo tal como estava numa data passada, para reproduzir e auditar análises anteriores.</documentation>
+        <property key="Épico" value="E6 · Manutenção, versões e rastreabilidade"/>
+        <property key="Como… (papel)" value="avaliador de segurança (AVS)"/>
+        <property key="Quero…" value="saber com que versão do modelo foi feita cada análise e consultar o modelo tal como estava numa data passada"/>
+        <property key="Para…" value="reproduzir e auditar análises anteriores"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-147" name="US-39" xsi:type="archimate:Requirement">
+        <documentation>Como modelador do MARIA, quero consultar o histórico de cada elemento: quem o alterou, quando, o quê e porquê, para perceber de onde veio uma alteração e quem a fez.</documentation>
+        <property key="Épico" value="E6 · Manutenção, versões e rastreabilidade"/>
+        <property key="Como… (papel)" value="modelador do MARIA"/>
+        <property key="Quero…" value="consultar o histórico de cada elemento: quem o alterou, quando, o quê e porquê"/>
+        <property key="Para…" value="perceber de onde veio uma alteração e quem a fez"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-153" name="US-44" xsi:type="archimate:Requirement">
+        <documentation>Como responsável de unidade operacional, quero ver os flows que ligam os modelos das diferentes unidades (centro de controlo e torres) e o efeito que um acontecimento numa unidade tem nas outras, para compreender as interdependências entre unidades sem perder o detalhe de cada uma.</documentation>
+        <property key="Épico" value="E7 · Arquitetura, serviços e outros sistemas"/>
+        <property key="Como… (papel)" value="responsável de unidade operacional"/>
+        <property key="Quero…" value="ver os flows que ligam os modelos das diferentes unidades (centro de controlo e torres) e o efeito que um acontecimento numa unidade tem nas outras"/>
+        <property key="Para…" value="compreender as interdependências entre unidades sem perder o detalhe de cada uma"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Depende de" value="US-17"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-156" name="US-49" xsi:type="archimate:Requirement">
+        <documentation>Como responsável de segurança da informação, quero ligar ativos de informação e riscos de segurança da informação (Part-IS) aos enablers, flow edges e funções do MARIA, para avaliar que funções e serviços ATM seriam afetados por um incidente de segurança da informação.</documentation>
+        <property key="Épico" value="E7 · Arquitetura, serviços e outros sistemas"/>
+        <property key="Como… (papel)" value="responsável de segurança da informação"/>
+        <property key="Quero…" value="ligar ativos de informação e riscos de segurança da informação (Part-IS) aos enablers, flow edges e funções do MARIA"/>
+        <property key="Para…" value="avaliar que funções e serviços ATM seriam afetados por um incidente de segurança da informação"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+      <element id="res-159" name="US-45" xsi:type="archimate:Requirement">
+        <documentation>Como gestor, quero consultar, para cada serviço ou subsistema declarado no modelo, o que recebe e fornece (inputs, outputs, controls, enablers) e as responsabilidades associadas, para saber o que cada serviço recebe e fornece, e quem responde por ele.</documentation>
+        <property key="Épico" value="E7 · Arquitetura, serviços e outros sistemas"/>
+        <property key="Como… (papel)" value="gestor"/>
+        <property key="Quero…" value="consultar, para cada serviço ou subsistema declarado no modelo, o que recebe e fornece (inputs, outputs, controls, enablers) e as responsabilidades associadas"/>
+        <property key="Para…" value="saber o que cada serviço recebe e fornece, e quem responde por ele"/>
+        <property key="Diogo · Visualização" value="Contributo"/>
+        <property key="Origem" value="Sessão + documento"/>
+        <property key="Natureza" value="Funcionalidade"/>
+        <property key="Estado" value="Proposta IST"/>
+      </element>
+    </folder>
+  </folder>
+  <folder id="res-5" type="implementation_migration" name="Implementation &amp; Migration"/>
+  <folder id="res-6" type="other" name="Other"/>
+  <folder id="res-7" type="relations" name="Relations"/>
+  <folder id="res-8" type="diagrams" name="Views">
+    <element id="res-9" name="00 | Resumo das atribuições" xsi:type="archimate:ArchimateDiagramModel">
+      <child id="res-10" fillColor="#EDF2F5" xsi:type="archimate:Note">
+        <bounds x="20" y="20" width="890" height="85"/>
+        <content>DIOGO PINTO  /  VISUALIZAÇÃO
+35 histórias atribuídas no catálogo v0.1: 17 como Principal e 18 como Contributo. As restantes 17 não têm atribuição na coluna de Diogo.</content>
+      </child>
+      <child id="res-11" fillColor="#EDF2F5" xsi:type="archimate:Note">
+        <bounds x="20" y="115" width="890" height="68"/>
+        <content>Fonte: MARIA_Catalogo_User_Stories_v0.1.xlsx · separador Catálogo. Mantêm-se o papel, a necessidade e a finalidade originais. Atribuição da equipa IST; não equivale a prioridade aprovada pela NAV.</content>
+      </child>
+      <child id="res-14" fillColor="#D8EDE6" xsi:type="archimate:Note">
+        <bounds x="20" y="205" width="435" height="48"/>
+        <content>PRINCIPAL  ·  17 histórias</content>
+      </child>
+      <child id="res-16" model="res-15" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="275" width="435" height="63"/>
+      </child>
+      <child id="res-28" model="res-27" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="350" width="435" height="63"/>
+      </child>
+      <child id="res-55" model="res-54" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="425" width="435" height="63"/>
+      </child>
+      <child id="res-64" model="res-63" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="500" width="435" height="63"/>
+      </child>
+      <child id="res-73" model="res-72" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="575" width="435" height="63"/>
+      </child>
+      <child id="res-79" model="res-78" xsi:type="archimate:DiagramModelReference">
+        <bounds x="20" y="650" width="435" height="63"/>
+      </child>
+      <child id="res-86" fillColor="#F3E6CF" xsi:type="archimate:Note">
+        <bounds x="470" y="205" width="435" height="48"/>
+        <content>CONTRIBUTO  ·  18 histórias</content>
+      </child>
+      <child id="res-88" model="res-87" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="275" width="435" height="63"/>
+      </child>
+      <child id="res-100" model="res-99" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="350" width="435" height="63"/>
+      </child>
+      <child id="res-112" model="res-111" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="425" width="435" height="63"/>
+      </child>
+      <child id="res-124" model="res-123" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="500" width="435" height="63"/>
+      </child>
+      <child id="res-136" model="res-135" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="575" width="435" height="63"/>
+      </child>
+      <child id="res-142" model="res-141" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="650" width="435" height="63"/>
+      </child>
+      <child id="res-151" model="res-150" xsi:type="archimate:DiagramModelReference">
+        <bounds x="470" y="725" width="435" height="63"/>
+      </child>
+    </element>
+    <folder id="res-12" name="01 | Principal">
+      <element id="res-15" name="E1 · Análise de impacto de alterações | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-17" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E1 · Análise de impacto de alterações   /   Diogo: Principal   /   3 histórias</content>
+        </child>
+        <child id="res-19" archimateElement="res-18" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-20" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como interveniente na gestão de alterações, quero selecionar um elemento no modelo e ver de imediato destacados os elementos afetados, distinguindo os diretos dos indiretos, para explorar a propagação de uma alteração sem ter de formular uma consulta.</content>
+        </child>
+        <child id="res-22" archimateElement="res-21" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="322" width="450" height="44"/>
+        </child>
+        <child id="res-23" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="367" width="450" height="130"/>
+          <content>Como interveniente na gestão de alterações, quero comparar o modelo antes e depois de uma alteração (elementos acrescentados, retirados e modificados), para rever com clareza o que a alteração muda no modelo.</content>
+        </child>
+        <child id="res-25" archimateElement="res-24" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-26" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="130"/>
+          <content>Como interveniente na gestão de alterações, quero ver o resultado de uma análise de impacto agregado por sistema, subsistema e serviço, e não só por função, para reconhecer o alcance da alteração nos termos em que a organização a gere.</content>
+        </child>
+      </element>
+      <element id="res-27" name="E2 · Compreensão, vistas e comunicação | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-29" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E2 · Compreensão, vistas e comunicação   /   Diogo: Principal   /   8 histórias</content>
+        </child>
+        <child id="res-31" archimateElement="res-30" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-32" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="150"/>
+          <content>Como gestor, quero consultar uma vista simplificada de uma função ou de um ramo, com poucos níveis e nomes em linguagem corrente, e aprofundar só quando precisar, para perceber o que a função faz e com quem se relaciona sem conhecer a notação SADT.</content>
+        </child>
+        <child id="res-34" archimateElement="res-33" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-35" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="387" width="450" height="150"/>
+          <content>Como interveniente na gestão de alterações, quero partilhar com outra equipa uma vista do modelo (mesma seleção, nível, filtros e versão) através de uma ligação estável, para discutir a mesma alteração sobre os mesmos elementos, como referência comum.</content>
+        </child>
+        <child id="res-37" archimateElement="res-36" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="599" width="450" height="44"/>
+        </child>
+        <child id="res-38" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="644" width="450" height="130"/>
+          <content>Como interveniente na gestão de alterações, quero usar o MARIA sem formação específica em SADT ou FMM, para que todos os intervenientes no processo de gestão de alterações possam participar na análise.</content>
+        </child>
+        <child id="res-40" archimateElement="res-39" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="836" width="450" height="44"/>
+        </child>
+        <child id="res-41" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="881" width="450" height="130"/>
+          <content>Como colaborador da NAV, quero percorrer o MARIA a partir de um serviço ou de uma unidade até às funções, flows, papéis e equipamentos envolvidos, com as definições ao lado, para compreender o negócio da NAV e a forma de trabalhar.</content>
+        </child>
+        <child id="res-43" archimateElement="res-42" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-44" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="150"/>
+          <content>Como engenheiro de sistemas, quero descer na mesma vista até às funções folha e aos flow edges, vendo para cada ligação a origem, o destino, o tipo (Input, Control, Enabler) e o flow a que pertence, para chegar a uma conclusão detalhada sobre cada ligação.</content>
+        </child>
+        <child id="res-46" archimateElement="res-45" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-47" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="387" width="450" height="110"/>
+          <content>Como colaborador da NAV, quero pesquisar e navegar o MARIA de forma interativa, por nome, código, equipamento ou papel, para encontrar depressa o que procuro sem conhecer a estrutura do modelo.</content>
+        </child>
+        <child id="res-49" archimateElement="res-48" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="559" width="450" height="44"/>
+        </child>
+        <child id="res-50" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="604" width="450" height="100"/>
+          <content>Como gestor, quero filtrar qualquer vista por serviço e por subsistema, para ver apenas a parte do modelo relevante para a minha área.</content>
+        </child>
+        <child id="res-52" archimateElement="res-51" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="766" width="450" height="44"/>
+        </child>
+        <child id="res-53" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="811" width="450" height="130"/>
+          <content>Como responsável de unidade operacional, quero obter o modelo da minha unidade (funções herdadas, filtradas, especializadas e acrescentadas), com a origem de cada elemento, para analisar falhas e alterações com o modelo da unidade.</content>
+        </child>
+      </element>
+      <element id="res-54" name="E3 · Cenários, simulação e estados | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-56" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E3 · Cenários, simulação e estados   /   Diogo: Principal   /   2 histórias</content>
+        </child>
+        <child id="res-58" archimateElement="res-57" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-59" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como avaliador de segurança (AVS), quero comparar lado a lado os resultados de duas ou mais simulações (por exemplo, com e sem um equipamento redundante), para explorar alternativas «what-if» e perceber as consequências de cada uma.</content>
+        </child>
+        <child id="res-61" archimateElement="res-60" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-62" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="130"/>
+          <content>Como avaliador de segurança (AVS), quero aceder às análises de impacto e às simulações numa interface pensada para o trabalho de avaliação de segurança, para não ter de reconstruir a análise noutras ferramentas.</content>
+        </child>
+      </element>
+      <element id="res-63" name="E4 · Lógica de flows, risco e métricas | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-65" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E4 · Lógica de flows, risco e métricas   /   Diogo: Principal   /   2 histórias</content>
+        </child>
+        <child id="res-67" archimateElement="res-66" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-68" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="170"/>
+          <content>Como avaliador de segurança (AVS), quero um catálogo de métricas de resiliência e segurança calculadas sobre o modelo (por exemplo, funções sem enabler alternativo ou dependentes de um único flow), cada uma com significado acordado, para avaliar a resiliência e a segurança e acompanhar o efeito das melhorias.</content>
+        </child>
+        <child id="res-70" archimateElement="res-69" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-71" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="130"/>
+          <content>Como gestão de topo, quero um painel de indicadores sobre o modelo e o que ele mostra (cobertura, pendências, alterações em análise, métricas de resiliência), para supervisionar o risco e as alterações com uma base objetiva.</content>
+        </child>
+      </element>
+      <element id="res-72" name="E5 · Cobertura e evolução do modelo | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-74" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E5 · Cobertura e evolução do modelo   /   Diogo: Principal   /   1 histórias</content>
+        </child>
+        <child id="res-76" archimateElement="res-75" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-77" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como especialista operacional, quero rever uma extensão proposta (por exemplo, novas subfunções da F-10.7) no seu contexto, vendo o que muda face ao modelo validado, para validar a extensão com rapidez e confiança.</content>
+        </child>
+      </element>
+      <element id="res-78" name="E6 · Manutenção, versões e rastreabilidade | Principal" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-80" fillColor="#D8EDE6" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E6 · Manutenção, versões e rastreabilidade   /   Diogo: Principal   /   1 histórias</content>
+        </child>
+        <child id="res-82" archimateElement="res-81" fillColor="#D8EDE6" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-83" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como especialista operacional, quero comentar e propor correções diretamente sobre um elemento do modelo e acompanhar a resposta, para que a revisão e a validação deixem de depender de comentários recolhidos em ficheiro.</content>
+        </child>
+      </element>
+    </folder>
+    <folder id="res-84" name="02 | Contributo">
+      <element id="res-87" name="E1 · Análise de impacto de alterações | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-89" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E1 · Análise de impacto de alterações   /   Diogo: Contributo   /   3 histórias</content>
+        </child>
+        <child id="res-91" archimateElement="res-90" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-92" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="170"/>
+          <content>Como interveniente na gestão de alterações, quero descrever uma alteração proposta diretamente sobre os elementos do modelo (funções, flows, equipamentos ou papéis acrescentados, retirados ou modificados), antes de ela ser implementada, para que a análise de impacto parta de uma descrição clara e sem ambiguidade.</content>
+        </child>
+        <child id="res-94" archimateElement="res-93" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="362" width="450" height="44"/>
+        </child>
+        <child id="res-95" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="407" width="450" height="170"/>
+          <content>Como interveniente na gestão de alterações, quero ver também os impactos que saem do sistema funcional para entidades externas (as representadas em F-0 Exterior: aeronaves, outros prestadores, aeródromos, autoridades), para perceber as consequências de uma alteração fora da NAV.</content>
+        </child>
+        <child id="res-97" archimateElement="res-96" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-98" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="170"/>
+          <content>Como interveniente na gestão de alterações, quero obter, para uma alteração proposta, a lista das funções, flows e interfaces internas que ela pode afetar, com o caminho que liga cada elemento à alteração, para perceber o que será afetado antes de implementar a alteração e avaliar se ela é viável.</content>
+        </child>
+      </element>
+      <element id="res-99" name="E2 · Compreensão, vistas e comunicação | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-101" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E2 · Compreensão, vistas e comunicação   /   Diogo: Contributo   /   3 histórias</content>
+        </child>
+        <child id="res-103" archimateElement="res-102" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-104" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="150"/>
+          <content>Como colaborador da NAV, quero encontrar sempre os mesmos termos para funções e flows, com definição, e um dicionário que relacione a terminologia técnica com a de gestão, para que perfis diferentes interpretem da mesma forma o que consultam e falem uma linguagem comum.</content>
+        </child>
+        <child id="res-106" archimateElement="res-105" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-107" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="387" width="450" height="150"/>
+          <content>Como gestor, quero obter, com apoio de GenAI, um resumo em linguagem natural de uma função, da sua vizinhança ou do impacto de uma alteração, com indicação dos elementos do modelo em que se baseia, para perceber depressa o essencial sem perder a ligação ao modelo.</content>
+        </child>
+        <child id="res-109" archimateElement="res-108" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-110" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="150"/>
+          <content>Como engenheiro de sistemas, quero uma vista centrada num equipamento ou num papel, com as funções que dele dependem, o tipo de dependência (única, alternativa, conjunta) e o contexto em que atua, para avaliar a parte técnica de uma alteração ou de uma falha.</content>
+        </child>
+      </element>
+      <element id="res-111" name="E3 · Cenários, simulação e estados | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-113" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E3 · Cenários, simulação e estados   /   Diogo: Contributo   /   3 histórias</content>
+        </child>
+        <child id="res-115" archimateElement="res-114" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-116" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="150"/>
+          <content>Como avaliador de segurança (AVS), quero definir um cenário sobre o modelo funcional: a situação concreta (unidade, setores abertos, enablers em serviço e respetivas quantidades, condições), para estudar o sistema nas condições em que uma falha ou alteração acontece, sem alterar o modelo.</content>
+        </child>
+        <child id="res-118" archimateElement="res-117" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-119" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="387" width="450" height="170"/>
+          <content>Como engenheiro de manutenção, quero registar e consultar a linha de vida dos equipamentos e sistemas (manutenções, avarias, entradas e saídas de serviço, planeadas e verificadas), ligada às funções que habilitam, para conhecer o estado do sistema funcional numa data e alimentar análises de disponibilidade e de impacto.</content>
+        </child>
+        <child id="res-121" archimateElement="res-120" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-122" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="150"/>
+          <content>Como avaliador de segurança (AVS), quero simular a falha ou a degradação de um equipamento, flow ou função num cenário e ver como os efeitos se propagam pelo modelo, para avaliar as consequências da falha e apoiar a avaliação de segurança.</content>
+        </child>
+      </element>
+      <element id="res-123" name="E4 · Lógica de flows, risco e métricas | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-125" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E4 · Lógica de flows, risco e métricas   /   Diogo: Contributo   /   3 histórias</content>
+        </child>
+        <child id="res-127" archimateElement="res-126" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-128" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="150"/>
+          <content>Como avaliador de segurança (AVS), quero classificar cada input, control e enabler de uma função pelo efeito que a sua perda tem (impede, degrada, sem efeito), para distinguir os componentes que condicionam de facto a função daqueles cuja alteração não tem impacto relevante.</content>
+        </child>
+        <child id="res-130" archimateElement="res-129" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-131" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="387" width="450" height="130"/>
+          <content>Como avaliador de segurança (AVS), quero aplicar algoritmos de grafos ao modelo (caminhos, pontos únicos de falha, cortes mínimos, centralidade), para identificar dependências críticas que apoiem a análise de risco.</content>
+        </child>
+        <child id="res-133" archimateElement="res-132" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-134" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="130"/>
+          <content>Como interveniente na gestão de alterações, quero que a análise de impacto use a lógica dos flows e as redundâncias, e não só a conectividade, para identificar os elementos que seriam de facto afetados, e não todos os que estão ligados.</content>
+        </child>
+      </element>
+      <element id="res-135" name="E5 · Cobertura e evolução do modelo | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-137" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E5 · Cobertura e evolução do modelo   /   Diogo: Contributo   /   1 histórias</content>
+        </child>
+        <child id="res-139" archimateElement="res-138" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-140" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como modelador do MARIA, quero ver o que está provisório ou incompleto no modelo (flow edges entre funções que não são folhas, definições «TBD», funções sem enabler ou sem control), para priorizar o trabalho de completar o modelo.</content>
+        </child>
+      </element>
+      <element id="res-141" name="E6 · Manutenção, versões e rastreabilidade | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-143" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E6 · Manutenção, versões e rastreabilidade   /   Diogo: Contributo   /   2 histórias</content>
+        </child>
+        <child id="res-145" archimateElement="res-144" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-146" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="130"/>
+          <content>Como avaliador de segurança (AVS), quero saber com que versão do modelo foi feita cada análise e consultar o modelo tal como estava numa data passada, para reproduzir e auditar análises anteriores.</content>
+        </child>
+        <child id="res-148" archimateElement="res-147" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-149" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="110"/>
+          <content>Como modelador do MARIA, quero consultar o histórico de cada elemento: quem o alterou, quando, o quê e porquê, para perceber de onde veio uma alteração e quem a fez.</content>
+        </child>
+      </element>
+      <element id="res-150" name="E7 · Arquitetura, serviços e outros sistemas | Contributo" xsi:type="archimate:ArchimateDiagramModel">
+        <child id="res-152" fillColor="#F3E6CF" xsi:type="archimate:Note">
+          <bounds x="20" y="15" width="920" height="52"/>
+          <content>E7 · Arquitetura, serviços e outros sistemas   /   Diogo: Contributo   /   3 histórias</content>
+        </child>
+        <child id="res-154" archimateElement="res-153" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-155" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="130" width="450" height="150"/>
+          <content>Como responsável de unidade operacional, quero ver os flows que ligam os modelos das diferentes unidades (centro de controlo e torres) e o efeito que um acontecimento numa unidade tem nas outras, para compreender as interdependências entre unidades sem perder o detalhe de cada uma.</content>
+        </child>
+        <child id="res-157" archimateElement="res-156" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="20" y="342" width="450" height="44"/>
+        </child>
+        <child id="res-158" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="20" y="387" width="450" height="150"/>
+          <content>Como responsável de segurança da informação, quero ligar ativos de informação e riscos de segurança da informação (Part-IS) aos enablers, flow edges e funções do MARIA, para avaliar que funções e serviços ATM seriam afetados por um incidente de segurança da informação.</content>
+        </child>
+        <child id="res-160" archimateElement="res-159" fillColor="#F3E6CF" xsi:type="archimate:DiagramObject">
+          <bounds x="485" y="85" width="450" height="44"/>
+        </child>
+        <child id="res-161" fillColor="#EDF2F5" xsi:type="archimate:Note">
+          <bounds x="485" y="130" width="450" height="150"/>
+          <content>Como gestor, quero consultar, para cada serviço ou subsistema declarado no modelo, o que recebe e fornece (inputs, outputs, controls, enablers) e as responsabilidades associadas, para saber o que cada serviço recebe e fornece, e quem responde por ele.</content>
+        </child>
+      </element>
+    </folder>
+  </folder>
+</archimate:model>
