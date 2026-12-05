@@ -1,0 +1,2220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="NAV Portugal e MARIA – modelo de contexto" id="id-30cb5a8cc5de5d7996a699ba03eb86ee" version="5.0.0">
+  <folder name="Strategy" id="fld-strategy" type="strategy"/>
+  <folder name="Business" id="fld-business" type="business">
+    <element xsi:type="archimate:BusinessActor" name="NAV Portugal, E.P.E." id="a_nav">
+      <documentation>Prestador civil de serviços de navegação aérea nas FIR de Lisboa e de Santa Maria.</documentation>
+    </element>
+    <element xsi:type="archimate:BusinessActor" name="Estado português (tutela setorial e financeira)" id="a_estado"/>
+    <element xsi:type="archimate:BusinessActor" name="União Europeia / Comissão Europeia" id="a_ce"/>
+    <element xsi:type="archimate:BusinessActor" name="ICAO" id="a_icao"/>
+    <element xsi:type="archimate:BusinessActor" name="EASA" id="a_easa"/>
+    <element xsi:type="archimate:BusinessActor" name="EUROCONTROL (Gestor de Rede; cobrança de taxas de rota)" id="a_ectl"/>
+    <element xsi:type="archimate:BusinessActor" name="ANAC (autoridade nacional de supervisão)" id="a_anac"/>
+    <element xsi:type="archimate:BusinessActor" name="IPMA" id="a_ipma">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:BusinessActor" name="Força Aérea Portuguesa" id="a_fa"/>
+    <element xsi:type="archimate:BusinessActor" name="Prestadores vizinhos (incl. ENAIRE / SW FAB)" id="a_viz"/>
+    <element xsi:type="archimate:BusinessActor" name="Utilizadores do espaço aéreo" id="a_users"/>
+    <element xsi:type="archimate:BusinessActor" name="Operadores aeroportuários" id="a_aero"/>
+    <element xsi:type="archimate:Contract" name="Estatutos da NAV (DL 404/98; DL 74/2003)" id="m_est">
+      <property key="Fonte" value="[3, 4]"/>
+    </element>
+    <element xsi:type="archimate:Contract" name="Designação como prestador ATS – FIR Lisboa e FIR Santa Maria" id="m_desig"/>
+    <element xsi:type="archimate:Contract" name="Planos regionais de navegação aérea da ICAO" id="m_rpna"/>
+    <element xsi:type="archimate:Contract" name="Acordo multilateral das taxas de rota" id="m_taxas"/>
+    <element xsi:type="archimate:Contract" name="Acordos do SW FAB (com Espanha)" id="m_swfab">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:BusinessObject" name="Certificado de prestador ATM/ANS (ANAC)" id="k_atmans">
+      <property key="Fonte" value="[5, 6]"/>
+    </element>
+    <element xsi:type="archimate:BusinessObject" name="Certificado de organização de formação de ATCO" id="k_atco"/>
+    <element xsi:type="archimate:BusinessObject" name="Certificado de organização de avaliação linguística" id="k_ling"/>
+    <element xsi:type="archimate:BusinessObject" name="Certificação do serviço de desenho de procedimentos de voo (2022)" id="k_fpd"/>
+    <element xsi:type="archimate:BusinessObject" name="Certificado ISO 9001:2015" id="k_iso">
+      <property key="Fonte" value="[22]"/>
+    </element>
+    <element xsi:type="archimate:BusinessService" name="Controlo de tráfego aéreo (área, aproximação, aeródromo)" id="s_ats"/>
+    <element xsi:type="archimate:BusinessService" name="Informação de voo e alerta" id="s_fis"/>
+    <element xsi:type="archimate:BusinessService" name="Informação aeronáutica (AIS)" id="s_ais"/>
+    <element xsi:type="archimate:BusinessService" name="Comunicações, navegação e vigilância (CNS)" id="s_cns"/>
+    <element xsi:type="archimate:BusinessService" name="Gestão do fluxo e da capacidade" id="s_atfcm"/>
+    <element xsi:type="archimate:BusinessService" name="Gestão do espaço aéreo" id="s_asm"/>
+    <element xsi:type="archimate:BusinessService" name="Meteorologia aeronáutica" id="s_met">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:BusinessService" name="Gestão da rede europeia (Gestor de Rede)" id="s_nm"/>
+    <element xsi:type="archimate:BusinessService" name="Certificação e supervisão" id="s_sup"/>
+    <element xsi:type="archimate:BusinessService" name="Cobrança das taxas de rota" id="s_crco"/>
+    <element xsi:type="archimate:BusinessRole" name="Prestador ATS" id="ro_ats"/>
+    <element xsi:type="archimate:BusinessRole" name="Prestador CNS" id="ro_cns"/>
+    <element xsi:type="archimate:BusinessRole" name="Prestador AIS" id="ro_ais"/>
+    <element xsi:type="archimate:BusinessRole" name="Organização de formação de ATCO" id="ro_fto"/>
+    <element xsi:type="archimate:BusinessActor" name="ACC de Lisboa" id="u_acclis"/>
+    <element xsi:type="archimate:BusinessActor" name="ACC oceânico de Santa Maria" id="u_accsm"/>
+    <element xsi:type="archimate:BusinessActor" name="Órgãos de aproximação e torres (continente e regiões autónomas)" id="u_twr"/>
+    <element xsi:type="archimate:BusinessActor" name="Órgãos de governação da NAV" id="u_gov"/>
+    <element xsi:type="archimate:BusinessFunction" name="F-1 Gestão do espaço aéreo" id="f1">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-2 Gestão do fluxo e da capacidade" id="f2">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-3 Fornecer informação meteorológica" id="f3">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-4 Fornecer informação aeronáutica" id="f4">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-5 Gerir o tráfego" id="f5">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-6 Responder a anomalias" id="f6">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-7 Alerta" id="f7">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-8 Gerir a sala de operações" id="f8">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-9 Suporte técnico" id="f9">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-10 Manter a infraestrutura" id="f10">
+      <documentation>Função de topo do MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-10.7 Gestão de pessoal" id="f107">
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-10.7.1 Recrutamento" id="f1071">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+      <property key="Fonte" value="[16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-10.7.2 Formação e requalificação" id="f1072">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+      <property key="Fonte" value="[16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="F-10.7.3 Gestão de competências e licenciamento" id="f1073">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+      <property key="Fonte" value="[16]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="SMS – sistema de gestão da segurança operacional" id="mg_sms">
+      <documentation>Implementado; certificado e supervisionado pela ANAC no âmbito do certificado de prestador.</documentation>
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="Gestão da mudança e avaliação de segurança das alterações" id="mg_chg">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="SGQ – sistema de gestão da qualidade" id="mg_sgq">
+      <documentation>Certificado ISO 9001:2015.</documentation>
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="SGSI – sistema de gestão da segurança da informação" id="mg_sgsi">
+      <documentation>Sistema único para todos os ativos; sem certificação ISO/IEC 27001 publicada; adaptação à Part-IS e NIS2 em curso ou prevista.</documentation>
+      <property key="Estado" value="existente (a confirmar)"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Sistema de gestão ambiental" id="mg_amb">
+      <documentation>Coberto por política; certificação ISO 14001 não encontrada.</documentation>
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Sistema de gestão da SST" id="mg_sst">
+      <documentation>Integração no sistema de gestão integrado prevista.</documentation>
+      <property key="Estado" value="previsto"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Gestão da continuidade do negócio" id="mg_bcm">
+      <documentation>Metas 2025–2030; sistema certificado não encontrado.</documentation>
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Sistema de gestão integrado" id="mg_sgi">
+      <property key="Estado" value="existente (política)"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Formação e gestão de competências" id="mg_comp">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Controlo interno, prevenção da corrupção e compliance" id="mg_ci">
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[45]"/>
+    </element>
+    <element xsi:type="archimate:BusinessFunction" name="Auditoria interna" id="mg_audit">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessObject" name="MARIA – modelo do sistema funcional ATM (&quot;as done&quot;)" id="bo_maria">
+      <documentation>Model of ATM Reality In Action. Funções F-1 a F-10, com entradas, saídas, controlos e enablers.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1, 16, 17]"/>
+    </element>
+    <element xsi:type="archimate:BusinessProcess" name="Manutenção e calibração do MARIA" id="bp_mariamnt">
+      <documentation>Entrevistar, mapear, validar e calibrar.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N3, N4]"/>
+    </element>
+    <element xsi:type="archimate:BusinessActor" name="ISO (International Organization for Standardization)" id="id-0db951fea1ee45b7a6438c3acdddd7ac">
+      <property key="Fonte" value="[18]"/>
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessActor" name="APCER" id="id-4ee8d3eac79e46b684ad535e519ebfdc">
+      <property key="Fonte" value="[22]"/>
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:BusinessActor" name="IQNet (The International Certification Network)" id="id-114e74931cd247cea7ebf538ace445b2">
+      <property key="Fonte" value="[22]"/>
+      <property key="Estado" value="existente"/>
+    </element>
+  </folder>
+  <folder name="Application" id="fld-application" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="MARIA – versão navegável" id="ap_maria">
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N3]"/>
+    </element>
+    <element xsi:type="archimate:ApplicationComponent" name="Sistemas ATM" id="ap_atm"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Sistemas de reporte de problemas e pedidos de alteração" id="ap_prob">
+      <documentation>Manutenção e desenvolvimento interno, ligados pela classificação MARIA.</documentation>
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[N1]"/>
+    </element>
+  </folder>
+  <folder name="Technology &amp; Physical" id="fld-technology" type="technology">
+    <element xsi:type="archimate:Node" name="Infraestrutura CNS (comunicações, navegação, vigilância)" id="n_cns"/>
+  </folder>
+  <folder name="Motivation" id="fld-motivation" type="motivation">
+    <element xsi:type="archimate:Driver" name="Segurança operacional (safety)" id="d_safety"/>
+    <element xsi:type="archimate:Driver" name="Capacidade e pontualidade" id="d_cap"/>
+    <element xsi:type="archimate:Driver" name="Custo-eficiência" id="d_cost"/>
+    <element xsi:type="archimate:Driver" name="Sustentabilidade ambiental" id="d_env"/>
+    <element xsi:type="archimate:Driver" name="Proteção e cibersegurança (security)" id="d_sec"/>
+    <element xsi:type="archimate:Driver" name="Continuidade do serviço público" id="d_cont"/>
+    <element xsi:type="archimate:Driver" name="Coordenação civil-militar" id="d_civmil"/>
+    <element xsi:type="archimate:Goal" name="Metas do plano de desempenho RP4 (2025–2029)" id="g_rp4">
+      <documentation>Metas por período de referência para segurança, capacidade, ambiente e custo-eficiência.</documentation>
+      <property key="Fonte" value="[12]"/>
+    </element>
+    <element xsi:type="archimate:Principle" name="Política de Gestão Integrada (Qualidade, Ambiente, Safety e Security)" id="p_gi">
+      <property key="Estado" value="existente"/>
+      <property key="Fonte" value="[25]"/>
+    </element>
+    <element xsi:type="archimate:Principle" name="Cultura justa (Just Culture)" id="p_jc"/>
+    <element xsi:type="archimate:Constraint" name="Convenção de Chicago e anexos da ICAO" id="c_icao">
+      <property key="Fonte" value="[7-9]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Céu Único Europeu (Reg. 549/2004; Reg. 2024/2803)" id="c_ses">
+      <property key="Fonte" value="[10, 11]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. (UE) 2018/1139 (regulamento de base da EASA)" id="c_1139">
+      <property key="Fonte" value="[13]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. de Execução (UE) 2017/373 (requisitos ATM/ANS)" id="c_373">
+      <property key="Fonte" value="[5]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. de Execução (UE) 2019/317 (desempenho e tarifação)" id="c_317">
+      <property key="Fonte" value="[12]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. (UE) 2015/340 (licenciamento de ATCO)" id="c_340">
+      <property key="Fonte" value="[42]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. de Execução (UE) 923/2012 (SERA)" id="c_sera">
+      <property key="Fonte" value="[43]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Reg. (UE) 376/2014 (reporte de ocorrências)" id="c_376">
+      <property key="Fonte" value="[44]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Part-IS – Reg. de Execução (UE) 2023/203" id="c_partis">
+      <property key="Fonte" value="[1]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Diretiva NIS2 – Diretiva (UE) 2022/2555" id="c_nis2">
+      <property key="Fonte" value="[23]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="Direito nacional (DL 404/98, DL 74/2003, DL 133/2013, DL 109-E/2021, DL 75/2024)" id="c_nac">
+      <property key="Fonte" value="[3, 4, 6, 14, 45]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="ISO 9001:2015" id="c_iso9001">
+      <property key="Fonte" value="[18]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="ISO/IEC 27001:2022" id="c_iso27001">
+      <property key="Fonte" value="[19]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="ISO 14001:2015" id="c_iso14001">
+      <property key="Fonte" value="[30]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="ISO 45001:2018" id="c_iso45001">
+      <property key="Fonte" value="[20]"/>
+    </element>
+    <element xsi:type="archimate:Constraint" name="ISO 22301:2019" id="c_iso22301">
+      <property key="Fonte" value="[31]"/>
+    </element>
+  </folder>
+  <folder name="Implementation &amp; Migration" id="fld-implementation_migration" type="implementation_migration"/>
+  <folder name="Other" id="fld-other" type="other">
+    <folder name="Agrupamentos" id="fld-grp">
+      <element xsi:type="archimate:Grouping" name="Referenciais normativos" id="g1_ref"/>
+      <element xsi:type="archimate:Grouping" name="Motivações e metas" id="g1_mot"/>
+      <element xsi:type="archimate:Grouping" name="Autoridades e organismos" id="g1_aut"/>
+      <element xsi:type="archimate:Grouping" name="Mandatos" id="g1_man"/>
+      <element xsi:type="archimate:Grouping" name="Autorizações e certificações ANAC" id="g1_cert"/>
+      <element xsi:type="archimate:Grouping" name="Coordenação" id="g1_coo"/>
+      <element xsi:type="archimate:Grouping" name="Serviços externos utilizados pela NAV" id="g1_ext"/>
+      <element xsi:type="archimate:Grouping" name="Serviços prestados pela NAV" id="g1_srv"/>
+      <element xsi:type="archimate:Grouping" name="Clientes" id="g1_cli"/>
+      <element xsi:type="archimate:Grouping" name="Governação" id="g2_gov"/>
+      <element xsi:type="archimate:Grouping" name="Referenciais dos sistemas de gestão" id="g2_ref"/>
+      <element xsi:type="archimate:Grouping" name="Gestão – sistemas de gestão" id="g2_mg"/>
+      <element xsi:type="archimate:Grouping" name="MARIA" id="g2_maria"/>
+      <element xsi:type="archimate:Grouping" name="Estrutura" id="g2_est"/>
+      <element xsi:type="archimate:Grouping" name="Operação – funções de topo do MARIA" id="g2_fn"/>
+      <element xsi:type="archimate:Grouping" name="F-10.7 Gestão de pessoal – proposta de decomposição (dissertação de 2026)" id="g2_f107"/>
+      <element xsi:type="archimate:Grouping" name="Serviços prestados" id="g2_srv"/>
+      <element xsi:type="archimate:Grouping" name="Aplicações e tecnologia" id="g2_app"/>
+      <element xsi:type="archimate:Grouping" name="Serviço externo" id="g2_ext"/>
+    </folder>
+    <element xsi:type="archimate:Grouping" name="Certificação de sistemas de gestão ISO" id="id-aa35572ef4ea47cf9ed80bd0ebed49b9"/>
+  </folder>
+  <folder name="Relations" id="fld-relations" type="relations">
+    <folder name="Relações entre agrupamentos" id="fld-grel">
+      <element xsi:type="archimate:AssociationRelationship" name="emitem" id="gr101" source="g1_aut" target="g1_ref" directed="true"/>
+      <element xsi:type="archimate:InfluenceRelationship" name="condicionam" id="gr102" source="g1_ref" target="g1_mot"/>
+      <element xsi:type="archimate:AssociationRelationship" name="está sujeita a" id="gr103" source="a_nav" target="g1_ref" directed="true"/>
+      <element xsi:type="archimate:AssociationRelationship" name="atribuem" id="gr104" source="g1_aut" target="g1_man" directed="true"/>
+      <element xsi:type="archimate:AssociationRelationship" name="atribuem responsabilidades" id="gr105" source="g1_man" target="a_nav" directed="true"/>
+      <element xsi:type="archimate:AssociationRelationship" name="habilitam" id="gr106" source="g1_cert" target="a_nav" directed="true"/>
+      <element xsi:type="archimate:AssignmentRelationship" name="presta" id="gr107" source="a_nav" target="g1_srv"/>
+      <element xsi:type="archimate:ServingRelationship" name="servem" id="gr108" source="g1_srv" target="g1_cli"/>
+      <element xsi:type="archimate:ServingRelationship" name="servem" id="gr109" source="g1_ext" target="a_nav"/>
+      <element xsi:type="archimate:AssociationRelationship" name="coordenação" id="gr110" source="g1_coo" target="a_nav" directed="true"/>
+      <element xsi:type="archimate:AssociationRelationship" name="exprimem necessidades" id="gr111" source="g1_cli" target="g1_mot" directed="true"/>
+      <element xsi:type="archimate:AssociationRelationship" name="emite" id="gr112" source="a_anac" target="g1_cert" directed="true"/>
+      <element xsi:type="archimate:RealizationRelationship" name="cumprem ou visam cumprir (ver estado)" id="gr201" source="g2_mg" target="g2_ref"/>
+      <element xsi:type="archimate:AssociationRelationship" name="referência comum para os sistemas de gestão ???" id="gr202" source="g2_mg" target="g2_maria" directed="true">
+        <property key="Estado" value="hipótese do projeto"/>
+      </element>
+      <element xsi:type="archimate:AssociationRelationship" name="descreve" id="gr203" source="bo_maria" target="g2_fn" directed="true"/>
+      <element xsi:type="archimate:AssignmentRelationship" name="prestam" id="gr204" source="g2_est" target="g2_srv"/>
+      <element xsi:type="archimate:RealizationRelationship" name="realizam" id="gr205" source="g2_fn" target="g2_srv"/>
+    </folder>
+    <element xsi:type="archimate:InfluenceRelationship" id="r1" source="d_safety" target="g_rp4"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="r2" source="d_cap" target="g_rp4"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="r3" source="d_cost" target="g_rp4"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="r4" source="d_env" target="g_rp4"/>
+    <element xsi:type="archimate:InfluenceRelationship" id="r5" source="c_317" target="g_rp4"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r6" source="a_icao" target="c_icao" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r7" source="a_ce" target="c_ses" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r8" source="a_ce" target="c_373" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r9" source="a_ce" target="c_317" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r10" source="a_ce" target="c_340" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r11" source="a_ce" target="c_sera" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r12" source="a_ce" target="c_376" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r13" source="a_ce" target="c_partis" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r14" source="a_ce" target="c_nis2" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="zela por" id="r15" source="a_easa" target="c_1139" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r16" source="a_estado" target="c_nac" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r17" source="m_est" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r18" source="m_desig" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r19" source="m_rpna" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r20" source="m_taxas" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r21" source="m_swfab" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r22" source="a_estado" target="m_est" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r23" source="a_icao" target="m_rpna" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r24" source="a_anac" target="k_atmans" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="habilita" id="r25" source="k_atmans" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r26" source="a_anac" target="k_atco" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="habilita" id="r27" source="k_atco" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r28" source="a_anac" target="k_ling" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="habilita" id="r29" source="k_ling" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="r30" source="a_anac" target="k_fpd" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="habilita" id="r31" source="k_fpd" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="certifica" id="r32" source="k_iso" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r33" source="a_nav" target="s_ats"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r34" source="a_nav" target="s_fis"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r35" source="a_nav" target="s_ais"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r36" source="a_nav" target="s_cns"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r37" source="a_nav" target="s_atfcm"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r38" source="a_nav" target="s_asm"/>
+    <element xsi:type="archimate:ServingRelationship" id="r39" source="s_ats" target="a_users"/>
+    <element xsi:type="archimate:ServingRelationship" id="r40" source="s_fis" target="a_users"/>
+    <element xsi:type="archimate:ServingRelationship" id="r41" source="s_ais" target="a_users"/>
+    <element xsi:type="archimate:ServingRelationship" id="r42" source="s_atfcm" target="a_users"/>
+    <element xsi:type="archimate:ServingRelationship" id="r43" source="s_ats" target="a_aero"/>
+    <element xsi:type="archimate:ServingRelationship" id="r44" source="s_ais" target="a_aero"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r45" source="a_ipma" target="s_met"/>
+    <element xsi:type="archimate:ServingRelationship" id="r46" source="s_met" target="a_nav"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r47" source="a_ectl" target="s_nm"/>
+    <element xsi:type="archimate:ServingRelationship" id="r48" source="s_nm" target="a_nav"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r49" source="a_ectl" target="s_crco"/>
+    <element xsi:type="archimate:ServingRelationship" id="r50" source="s_crco" target="a_nav"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r51" source="a_anac" target="s_sup"/>
+    <element xsi:type="archimate:ServingRelationship" id="r52" source="s_sup" target="a_nav"/>
+    <element xsi:type="archimate:AssociationRelationship" name="coordenação civil-militar" id="r53" source="a_fa" target="s_asm" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="coordenação; SW FAB" id="r54" source="a_viz" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r56" source="a_nav" target="ro_ats"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r57" source="a_nav" target="ro_cns"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r58" source="a_nav" target="ro_ais"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r59" source="a_nav" target="ro_fto"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r60" source="a_nav" target="u_acclis"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r61" source="a_nav" target="u_accsm"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r62" source="a_nav" target="u_twr"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r63" source="a_nav" target="u_gov"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r64" source="ro_ats" target="s_ats"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r65" source="ro_ats" target="s_fis"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r66" source="ro_cns" target="s_cns"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r67" source="ro_ais" target="s_ais"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r68" source="u_acclis" target="f5"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r69" source="u_accsm" target="f5"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r70" source="u_twr" target="f5"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r71" source="f1" target="s_asm"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r72" source="f2" target="s_atfcm"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r73" source="f4" target="s_ais"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r74" source="f5" target="s_ats"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r75" source="f7" target="s_fis"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r76" source="f9" target="s_cns"/>
+    <element xsi:type="archimate:ServingRelationship" id="r77" source="s_met" target="f3"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r78" source="f10" target="f107"/>
+    <element xsi:type="archimate:CompositionRelationship" id="r79" source="f107" target="f1071">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+    </element>
+    <element xsi:type="archimate:CompositionRelationship" id="r80" source="f107" target="f1072">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+    </element>
+    <element xsi:type="archimate:CompositionRelationship" id="r81" source="f107" target="f1073">
+      <property key="Estado" value="proposta (dissertação 2026)"/>
+    </element>
+    <element xsi:type="archimate:AssignmentRelationship" id="r82" source="u_gov" target="mg_ci"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r83" source="u_gov" target="mg_audit"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r84" source="mg_sgi" target="p_gi"/>
+    <element xsi:type="archimate:AggregationRelationship" id="r85" source="mg_sgi" target="mg_sms">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AggregationRelationship" id="r86" source="mg_sgi" target="mg_sgq">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AggregationRelationship" id="r87" source="mg_sgi" target="mg_sgsi">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AggregationRelationship" id="r88" source="mg_sgi" target="mg_amb">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AggregationRelationship" name="integração prevista" id="r89" source="mg_sgi" target="mg_sst">
+      <property key="Estado" value="previsto"/>
+    </element>
+    <element xsi:type="archimate:CompositionRelationship" id="r90" source="mg_sms" target="mg_chg"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r91" source="mg_ci" target="c_nac"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r92" source="mg_sms" target="c_373">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" id="r93" source="mg_sgq" target="c_iso9001">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="sem certificação publicada" id="r94" source="mg_sgsi" target="c_iso27001">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="adaptação em curso ou prevista" id="r95" source="mg_sgsi" target="c_partis">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="adaptação em curso ou prevista" id="r96" source="mg_sgsi" target="c_nis2">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="certificação não encontrada" id="r97" source="mg_amb" target="c_iso14001">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="certificação não encontrada" id="r98" source="mg_sst" target="c_iso45001">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:RealizationRelationship" name="certificação não encontrada" id="r99" source="mg_bcm" target="c_iso22301">
+      <property key="Estado" value="a confirmar"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="certifica" id="r100" source="k_iso" target="mg_sgq" directed="true"/>
+    <element xsi:type="archimate:AccessRelationship" name="usa (avaliação de alterações)" id="r101" source="mg_chg" target="bo_maria" accessType="1">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AccessRelationship" name="usa (formação)" id="r102" source="mg_comp" target="bo_maria" accessType="1">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AccessRelationship" name="mantém" id="r103" source="bp_mariamnt" target="bo_maria" accessType="3">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="evidencia conformidade" id="r104" source="bo_maria" target="c_373" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="apresenta" id="r105" source="ap_maria" target="bo_maria" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="classificação por funções" id="r106" source="ap_prob" target="bo_maria" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="ligação ativo–função (Part-IS)" id="r107" source="mg_sgsi" target="bo_maria" directed="true">
+      <property key="Estado" value="hipótese do projeto"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="funções críticas e dependências" id="r108" source="mg_bcm" target="bo_maria" directed="true">
+      <property key="Estado" value="hipótese do projeto"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="mapa de funções e processos" id="r109" source="mg_sgq" target="bo_maria" directed="true">
+      <property key="Estado" value="hipótese do projeto"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="referência comum do núcleo operacional" id="r110" source="mg_sgi" target="bo_maria" directed="true">
+      <property key="Estado" value="hipótese do projeto"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r112" source="bo_maria" target="f1" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r113" source="bo_maria" target="f2" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r114" source="bo_maria" target="f3" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r115" source="bo_maria" target="f4" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r116" source="bo_maria" target="f5" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r117" source="bo_maria" target="f6" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r118" source="bo_maria" target="f7" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r119" source="bo_maria" target="f8" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r120" source="bo_maria" target="f9" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:AssociationRelationship" name="descreve" id="r121" source="bo_maria" target="f10" directed="true">
+      <property key="Estado" value="existente"/>
+    </element>
+    <element xsi:type="archimate:ServingRelationship" id="r122" source="ap_atm" target="f5"/>
+    <element xsi:type="archimate:ServingRelationship" id="r123" source="ap_atm" target="f8"/>
+    <element xsi:type="archimate:ServingRelationship" id="r124" source="n_cns" target="ap_atm"/>
+    <element xsi:type="archimate:ServingRelationship" id="r125" source="ap_prob" target="f9"/>
+    <element xsi:type="archimate:ServingRelationship" id="r126" source="ap_prob" target="mg_chg"/>
+    <element xsi:type="archimate:AssociationRelationship" name="mantém" id="r127" source="f9" target="n_cns" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="exprimem" id="rx1" source="a_users" target="d_cap" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="exprimem" id="rx2" source="a_users" target="d_cost" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="exprimem" id="rx3" source="a_aero" target="d_cap" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="emite" id="id-439b6918422e4eb1afb2a88212195565" source="id-4ee8d3eac79e46b684ad535e519ebfdc" target="k_iso" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="certifica" id="id-9c38eeaf995548bb80ff66318e4eab08" source="id-aa35572ef4ea47cf9ed80bd0ebed49b9" target="a_nav" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="publica" id="id-7d1b5abd8a024c09be7278c574e1139c" source="id-0db951fea1ee45b7a6438c3acdddd7ac" target="c_iso9001" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="atesta conformidade com" id="id-e9d44f964a0d4579a4f5099fb0aa099a" source="k_iso" target="c_iso9001" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="é membro de" id="id-52e70296a938449cb3682d5abc5ccea9" source="id-4ee8d3eac79e46b684ad535e519ebfdc" target="id-114e74931cd247cea7ebf538ace445b2" directed="true"/>
+    <element xsi:type="archimate:AssociationRelationship" name="reconhece" id="id-1f99ac499f8f43caa872bdbd61f56258" source="id-114e74931cd247cea7ebf538ace445b2" target="k_iso" directed="true"/>
+    <element xsi:type="archimate:AggregationRelationship" id="id-efa43c64b56e429b94ccae8b51994dc8" source="s_met" target="g2_ext"/>
+    <element xsi:type="archimate:AggregationRelationship" id="id-19eae35ef88449dc8cb6090a8334035b" source="g2_ext" target="s_met"/>
+  </folder>
+  <folder name="Views" id="fld-diagrams" type="diagrams">
+    <folder name="Vista 1 – Contexto geral" id="fld-v1">
+      <element xsi:type="archimate:ArchimateDiagramModel" name="1.1 Contexto geral da NAV Portugal – relações entre agrupamentos" id="v11">
+        <child xsi:type="archimate:Note" id="v11-n11" textAlignment="1">
+          <bounds x="32" y="24" width="1200" height="60"/>
+          <content>1.1 Contexto geral da NAV Portugal – relações entre agrupamentos
+As relações ligam, sempre que possível, agrupamentos; só se mostram relações entre elementos individuais quando não se aplicam ao agrupamento. Estado: «a confirmar», «previsto», «proposta» e «hipótese» no nome do elemento; relações a roxo = hipótese do projeto, a laranja = a confirmar. Propriedades Estado e Fonte em cada elemento e relação.</content>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_ref" targetConnections="v11-gr101 v11-gr103" archimateElement="g1_ref" type="1">
+          <bounds x="32" y="96" width="784" height="253"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr102" source="v11-g1_ref" target="v11-g1_mot" archimateRelationship="gr102"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_icao" archimateElement="c_icao">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_ses" archimateElement="c_ses">
+            <bounds x="208" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_1139" archimateElement="c_1139">
+            <bounds x="400" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_373" archimateElement="c_373">
+            <bounds x="592" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_317" archimateElement="c_317">
+            <bounds x="16" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_340" archimateElement="c_340">
+            <bounds x="208" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_sera" archimateElement="c_sera">
+            <bounds x="400" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_376" archimateElement="c_376">
+            <bounds x="592" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_partis" archimateElement="c_partis">
+            <bounds x="16" y="180" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_nis2" archimateElement="c_nis2">
+            <bounds x="208" y="180" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_nac" archimateElement="c_nac">
+            <bounds x="400" y="180" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_aut" archimateElement="g1_aut" type="1">
+          <bounds x="32" y="496" width="208" height="405"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr101" source="v11-g1_aut" target="v11-g1_ref" archimateRelationship="gr101">
+            <bendpoint startX="-64" startY="-260" endX="-352" endY="196"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr104" source="v11-g1_aut" target="v11-g1_man" archimateRelationship="gr104">
+            <bendpoint startX="20" startY="-266" endX="-384" endY="-18"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_estado" archimateElement="a_estado">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_ce" archimateElement="a_ce">
+            <bounds x="16" y="104" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_icao" archimateElement="a_icao">
+            <bounds x="16" y="176" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_easa" archimateElement="a_easa">
+            <bounds x="16" y="248" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_anac" archimateElement="a_anac">
+            <bounds x="16" y="320" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r51" source="v11-a_anac" target="v11-s_sup" archimateRelationship="r51">
+              <bendpoint startX="-16" startY="112" endX="-32" endY="-112"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-gr112" source="v11-a_anac" target="v11-g1_cert" archimateRelationship="gr112">
+              <bendpoint startX="44" startY="100" endX="-220" endY="52"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_ext" archimateElement="g1_ext" type="1">
+          <bounds x="48" y="1008" width="1276" height="140"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr109" source="v11-g1_ext" target="v11-a_nav" archimateRelationship="gr109">
+            <bendpoint startX="263" startY="-237" endX="295" endY="235"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_sup" targetConnections="v11-r51" archimateElement="s_sup">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_ipma" lineColor="#b86e00" archimateElement="a_ipma">
+            <bounds x="1076" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r45" source="v11-a_ipma" target="v11-s_met" archimateRelationship="r45"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_ectl" archimateElement="a_ectl">
+            <bounds x="224" y="64" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r47" source="v11-a_ectl" target="v11-s_nm" archimateRelationship="r47">
+              <bendpoint startX="96" startY="16" endX="-328" endY="16"/>
+              <bendpoint startX="328" startY="16" endX="-96" endY="16"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r49" source="v11-a_ectl" target="v11-s_crco" archimateRelationship="r49">
+              <bendpoint startX="96" startY="-16" endX="-120" endY="16"/>
+              <bendpoint startX="120" startY="-16" endX="-96" endY="16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_met" targetConnections="v11-r45" lineColor="#b86e00" archimateElement="s_met">
+            <bounds x="852" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_nm" targetConnections="v11-r47" archimateElement="s_nm">
+            <bounds x="648" y="64" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_crco" targetConnections="v11-r49" archimateElement="s_crco">
+            <bounds x="440" y="32" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_man" targetConnections="v11-gr104" archimateElement="g1_man" type="1">
+          <bounds x="252" y="360" width="576" height="181"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr105" source="v11-g1_man" target="v11-a_nav" archimateRelationship="gr105"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-m_est" archimateElement="m_est" type="1">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-m_desig" archimateElement="m_desig" type="1">
+            <bounds x="200" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-m_rpna" archimateElement="m_rpna" type="1">
+            <bounds x="384" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-m_taxas" archimateElement="m_taxas" type="1">
+            <bounds x="16" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-m_swfab" lineColor="#b86e00" archimateElement="m_swfab" type="1">
+            <bounds x="200" y="108" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-a_nav" targetConnections="v11-gr109 v11-gr105 v11-gr106 v11-gr110 v11-id-9c38eeaf995548bb80ff66318e4eab08" fillColor="#ffff00" archimateElement="a_nav">
+          <bounds x="276" y="588" width="757" height="36"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr103" source="v11-a_nav" target="v11-g1_ref" archimateRelationship="gr103">
+            <bendpoint startX="222" startY="-344" endX="452" endY="102"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr107" source="v11-a_nav" target="v11-g1_srv" archimateRelationship="gr107"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_cert" targetConnections="v11-gr112" archimateElement="g1_cert" type="1">
+          <bounds x="276" y="664" width="208" height="320"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr106" source="v11-g1_cert" target="v11-a_nav" archimateRelationship="gr106"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-k_atmans" archimateElement="k_atmans" type="1">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-k_atco" archimateElement="k_atco" type="1">
+            <bounds x="16" y="248" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-k_ling" archimateElement="k_ling" type="1">
+            <bounds x="16" y="176" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-k_fpd" archimateElement="k_fpd" type="1">
+            <bounds x="16" y="104" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_srv" targetConnections="v11-gr107" archimateElement="g1_srv" type="1">
+          <bounds x="1120" y="552" width="416" height="304"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr108" source="v11-g1_srv" target="v11-g1_cli" archimateRelationship="gr108"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_ats" archimateElement="s_ats">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_fis" archimateElement="s_fis">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_ais" archimateElement="s_ais">
+            <bounds x="16" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_cns" archimateElement="s_cns">
+            <bounds x="224" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_atfcm" archimateElement="s_atfcm">
+            <bounds x="16" y="224" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-s_asm" archimateElement="s_asm">
+            <bounds x="224" y="224" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_cli" targetConnections="v11-gr108" archimateElement="g1_cli" type="1">
+          <bounds x="931" y="399" width="432" height="112"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr111" source="v11-g1_cli" target="v11-g1_mot" archimateRelationship="gr111">
+            <bendpoint startX="296" endX="232" endY="224"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_users" archimateElement="a_users">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_aero" archimateElement="a_aero">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_coo" archimateElement="g1_coo" type="1">
+          <bounds x="1104" y="876" width="432" height="112"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-gr110" source="v11-g1_coo" target="v11-a_nav" archimateRelationship="gr110">
+            <bendpoint startX="-312" startY="-8" endX="354" endY="256"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_fa" archimateElement="a_fa">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-a_viz" archimateElement="a_viz">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v11-g1_mot" targetConnections="v11-gr102 v11-gr111" archimateElement="g1_mot" type="1">
+          <bounds x="928" y="96" width="608" height="277"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_sec" archimateElement="d_sec">
+            <bounds x="16" y="36" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_cont" archimateElement="d_cont">
+            <bounds x="208" y="36" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_civmil" archimateElement="d_civmil">
+            <bounds x="400" y="36" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-g_rp4" targetConnections="v11-r1 v11-r2 v11-r3 v11-r4" archimateElement="g_rp4">
+            <bounds x="208" y="160" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_safety" archimateElement="d_safety">
+            <bounds x="16" y="112" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r1" source="v11-d_safety" target="v11-g_rp4" archimateRelationship="r1">
+              <bendpoint startX="168" endX="-24" endY="-48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_cap" archimateElement="d_cap">
+            <bounds x="16" y="208" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r2" source="v11-d_cap" target="v11-g_rp4" archimateRelationship="r2">
+              <bendpoint startX="168" endX="-24" endY="48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_cost" archimateElement="d_cost">
+            <bounds x="400" y="208" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r3" source="v11-d_cost" target="v11-g_rp4" archimateRelationship="r3">
+              <bendpoint startX="-168" endX="24" endY="48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-d_env" archimateElement="d_env">
+            <bounds x="400" y="112" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-r4" source="v11-d_env" target="v11-g_rp4" archimateRelationship="r4">
+              <bendpoint startX="-168" endX="24" endY="-48"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-b7c0d4632e334884a2ce265fee08485f" textAlignment="1" archimateElement="id-aa35572ef4ea47cf9ed80bd0ebed49b9" type="1">
+          <bounds x="500" y="664" width="413" height="320"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v11-id-9c38eeaf995548bb80ff66318e4eab08" source="id-b7c0d4632e334884a2ce265fee08485f" target="v11-a_nav" archimateRelationship="id-9c38eeaf995548bb80ff66318e4eab08"/>
+          <child xsi:type="archimate:DiagramObject" id="v11-k_iso" targetConnections="v11-id-439b6918422e4eb1afb2a88212195565 v11-id-1f99ac499f8f43caa872bdbd61f56258" archimateElement="k_iso" type="1">
+            <bounds x="208" y="135" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-id-e9d44f964a0d4579a4f5099fb0aa099a" source="v11-k_iso" target="v11-c_iso9001" archimateRelationship="id-e9d44f964a0d4579a4f5099fb0aa099a"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-ffb237f8f5c34d5a9f87219470ebc6a1" archimateElement="id-0db951fea1ee45b7a6438c3acdddd7ac">
+            <bounds x="16" y="72" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-id-7d1b5abd8a024c09be7278c574e1139c" source="id-ffb237f8f5c34d5a9f87219470ebc6a1" target="v11-c_iso9001" archimateRelationship="id-7d1b5abd8a024c09be7278c574e1139c">
+              <bendpoint startX="8" startY="-56" endX="-184" endY="-16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-2a64c53246e040a1b53f53ab7aa47657" archimateElement="id-4ee8d3eac79e46b684ad535e519ebfdc">
+            <bounds x="16" y="144" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-id-439b6918422e4eb1afb2a88212195565" source="id-2a64c53246e040a1b53f53ab7aa47657" target="v11-k_iso" archimateRelationship="id-439b6918422e4eb1afb2a88212195565">
+              <bendpoint startX="32" startY="52" endX="-160" endY="61"/>
+              <bendpoint startX="140" startY="52" endX="-52" endY="61"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-id-52e70296a938449cb3682d5abc5ccea9" source="id-2a64c53246e040a1b53f53ab7aa47657" target="id-a889f71b9c9b4488a298909df8a0d7fc" archimateRelationship="id-52e70296a938449cb3682d5abc5ccea9">
+              <bendpoint startX="-64" startY="84" endX="-144" endY="4"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-a889f71b9c9b4488a298909df8a0d7fc" targetConnections="v11-id-52e70296a938449cb3682d5abc5ccea9" archimateElement="id-114e74931cd247cea7ebf538ace445b2">
+            <bounds x="108" y="240" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v11-id-1f99ac499f8f43caa872bdbd61f56258" source="id-a889f71b9c9b4488a298909df8a0d7fc" target="v11-k_iso" archimateRelationship="id-1f99ac499f8f43caa872bdbd61f56258">
+              <bendpoint startX="192" endY="80"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v11-c_iso9001" targetConnections="v11-id-7d1b5abd8a024c09be7278c574e1139c v11-id-e9d44f964a0d4579a4f5099fb0aa099a" archimateElement="c_iso9001">
+            <bounds x="208" y="32" width="176" height="64"/>
+          </child>
+        </child>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="1.2 Contexto geral da NAV Portugal – todas as relações entre elementos" id="v12">
+        <child xsi:type="archimate:Note" id="v12-n12" textAlignment="1">
+          <bounds x="32" y="24" width="1200" height="60"/>
+          <content>1.2 Contexto geral da NAV Portugal – todas as relações entre elementos individuais
+Estado: «a confirmar», «previsto», «proposta» e «hipótese» no nome do elemento; relações a roxo = hipótese do projeto, a laranja = a confirmar. Propriedades Estado e Fonte em cada elemento e relação.</content>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_ref" archimateElement="g1_ref" type="1">
+          <bounds x="32" y="160" width="832" height="304"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_icao" targetConnections="v12-r6" archimateElement="c_icao">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_ses" targetConnections="v12-r7" archimateElement="c_ses">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_1139" targetConnections="v12-r15" archimateElement="c_1139">
+            <bounds x="432" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_373" targetConnections="v12-r8" archimateElement="c_373">
+            <bounds x="640" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_317" targetConnections="v12-r9" archimateElement="c_317">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r5" source="v12-c_317" target="v12-g_rp4" archimateRelationship="r5">
+              <bendpoint startY="-48" endX="-1960" endY="48"/>
+              <bendpoint startX="104" startY="-48" endX="-1856" endY="48"/>
+              <bendpoint startX="104" startY="-176" endX="-1856" endY="-80"/>
+              <bendpoint startX="1224" startY="-176" endX="-736" endY="-80"/>
+              <bendpoint startX="1224" startY="-48" endX="-736" endY="48"/>
+              <bendpoint startX="1856" startY="-48" endX="-104" endY="48"/>
+              <bendpoint startX="1856" startY="-96" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_340" targetConnections="v12-r10" archimateElement="c_340">
+            <bounds x="224" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_sera" targetConnections="v12-r11" archimateElement="c_sera">
+            <bounds x="432" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_376" targetConnections="v12-r12" archimateElement="c_376">
+            <bounds x="640" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_partis" targetConnections="v12-r13" archimateElement="c_partis">
+            <bounds x="16" y="224" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_nis2" targetConnections="v12-r14" archimateElement="c_nis2">
+            <bounds x="224" y="224" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-c_nac" targetConnections="v12-r16" archimateElement="c_nac">
+            <bounds x="432" y="224" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_aut" archimateElement="g1_aut" type="1">
+          <bounds x="32" y="608" width="208" height="496"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_estado" archimateElement="a_estado">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r16" source="v12-a_estado" target="v12-c_nac" archimateRelationship="r16">
+              <bendpoint startX="96" startY="-16" endX="-320" endY="240"/>
+              <bendpoint startX="312" startY="-16" endX="-104" endY="240"/>
+              <bendpoint startX="312" startY="-256" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r22" source="v12-a_estado" target="v12-m_est" archimateRelationship="r22"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_ce" archimateElement="a_ce">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r7" source="v12-a_ce" target="v12-c_ses" archimateRelationship="r7">
+              <bendpoint startY="-48" endX="-208" endY="496"/>
+              <bendpoint startX="112" startY="-48" endX="-96" endY="496"/>
+              <bendpoint startX="112" startY="-304" endX="-96" endY="240"/>
+              <bendpoint startX="104" startY="-304" endX="-104" endY="240"/>
+              <bendpoint startX="104" startY="-496" endX="-104" endY="48"/>
+              <bendpoint startX="208" startY="-496" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r8" source="v12-a_ce" target="v12-c_373" archimateRelationship="r8">
+              <bendpoint startX="112" endX="-512" endY="544"/>
+              <bendpoint startX="112" startY="-304" endX="-512" endY="240"/>
+              <bendpoint startX="104" startY="-304" endX="-520" endY="240"/>
+              <bendpoint startX="104" startY="-400" endX="-520" endY="144"/>
+              <bendpoint startX="520" startY="-400" endX="-104" endY="144"/>
+              <bendpoint startX="520" startY="-544" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r9" source="v12-a_ce" target="v12-c_317" archimateRelationship="r9">
+              <bendpoint startY="-48" endY="400"/>
+              <bendpoint startX="112" startY="-48" endX="112" endY="400"/>
+              <bendpoint startX="112" startY="-304" endX="112" endY="144"/>
+              <bendpoint startX="104" startY="-304" endX="104" endY="144"/>
+              <bendpoint startX="104" startY="-400" endX="104" endY="48"/>
+              <bendpoint startY="-400" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r10" source="v12-a_ce" target="v12-c_340" archimateRelationship="r10">
+              <bendpoint startY="-48" endX="-208" endY="400"/>
+              <bendpoint startX="112" startY="-48" endX="-96" endY="400"/>
+              <bendpoint startX="112" startY="-304" endX="-96" endY="144"/>
+              <bendpoint startX="104" startY="-304" endX="-104" endY="144"/>
+              <bendpoint startX="104" startY="-400" endX="-104" endY="48"/>
+              <bendpoint startX="208" startY="-400" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r11" source="v12-a_ce" target="v12-c_sera" archimateRelationship="r11">
+              <bendpoint startY="-48" endX="-416" endY="400"/>
+              <bendpoint startX="112" startY="-48" endX="-304" endY="400"/>
+              <bendpoint startX="112" startY="-304" endX="-304" endY="144"/>
+              <bendpoint startX="104" startY="-304" endX="-312" endY="144"/>
+              <bendpoint startX="104" startY="-400" endX="-312" endY="48"/>
+              <bendpoint startX="416" startY="-400" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r12" source="v12-a_ce" target="v12-c_376" archimateRelationship="r12">
+              <bendpoint startX="112" endX="-512" endY="448"/>
+              <bendpoint startX="112" startY="-304" endX="-512" endY="144"/>
+              <bendpoint startX="104" startY="-304" endX="-520" endY="144"/>
+              <bendpoint startX="104" startY="-400" endX="-520" endY="48"/>
+              <bendpoint startX="520" startY="-400" endX="-104" endY="48"/>
+              <bendpoint startX="520" startY="-448" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r13" source="v12-a_ce" target="v12-c_partis" archimateRelationship="r13">
+              <bendpoint startY="-48" endY="304"/>
+              <bendpoint startX="112" startY="-48" endX="112" endY="304"/>
+              <bendpoint startX="112" startY="-304" endX="112" endY="48"/>
+              <bendpoint startY="-304" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r14" source="v12-a_ce" target="v12-c_nis2" archimateRelationship="r14">
+              <bendpoint startY="-48" endX="-208" endY="304"/>
+              <bendpoint startX="112" startY="-48" endX="-96" endY="304"/>
+              <bendpoint startX="112" startY="-304" endX="-96" endY="48"/>
+              <bendpoint startX="208" startY="-304" endY="48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_icao" archimateElement="a_icao">
+            <bounds x="16" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r6" source="v12-a_icao" target="v12-c_icao" archimateRelationship="r6">
+              <bendpoint startY="-48" endY="592"/>
+              <bendpoint startX="-112" startY="-48" endX="-112" endY="592"/>
+              <bendpoint startX="-112" startY="-592" endX="-112" endY="48"/>
+              <bendpoint startY="-592" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r23" source="v12-a_icao" target="v12-m_rpna" archimateRelationship="r23">
+              <bendpoint startX="888" endX="-88" endY="192"/>
+              <bendpoint startX="888" startY="-136" endX="-88" endY="56"/>
+              <bendpoint startX="872" startY="-136" endX="-104" endY="56"/>
+              <bendpoint startX="872" startY="-192" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_easa" archimateElement="a_easa">
+            <bounds x="16" y="320" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r15" source="v12-a_easa" target="v12-c_1139" archimateRelationship="r15">
+              <bendpoint startX="296" endX="-120" endY="736"/>
+              <bendpoint startX="296" startY="-496" endX="-120" endY="240"/>
+              <bendpoint startX="312" startY="-496" endX="-104" endY="240"/>
+              <bendpoint startX="312" startY="-736" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_anac" archimateElement="a_anac">
+            <bounds x="16" y="416" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r24" source="v12-a_anac" target="v12-k_atmans" archimateRelationship="r24">
+              <bendpoint startX="432" endX="-128" endY="-176"/>
+              <bendpoint startX="432" startY="176" endX="-128"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r26" source="v12-a_anac" target="v12-k_atco" archimateRelationship="r26">
+              <bendpoint startX="432" endX="-336" endY="-176"/>
+              <bendpoint startX="432" startY="80" endX="-336" endY="-96"/>
+              <bendpoint startX="760" startY="80" endX="-8" endY="-96"/>
+              <bendpoint startX="760" startY="136" endX="-8" endY="-40"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r28" source="v12-a_anac" target="v12-k_ling" archimateRelationship="r28">
+              <bendpoint startX="432" endX="-544" endY="-176"/>
+              <bendpoint startX="432" startY="80" endX="-544" endY="-96"/>
+              <bendpoint startX="872" startY="80" endX="-104" endY="-96"/>
+              <bendpoint startX="872" startY="176" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r30" source="v12-a_anac" target="v12-k_fpd" archimateRelationship="r30">
+              <bendpoint startX="432" endX="-128" endY="-272"/>
+              <bendpoint startX="432" startY="272" endX="-128"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r51" source="v12-a_anac" target="v12-s_sup" archimateRelationship="r51"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_ext" archimateElement="g1_ext" type="1">
+          <bounds x="32" y="1248" width="416" height="304"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_sup" targetConnections="v12-r51" archimateElement="s_sup">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r52" source="v12-s_sup" target="v12-a_nav" archimateRelationship="r52">
+              <bendpoint startX="104" endX="-664" endY="320"/>
+              <bendpoint startX="104" startY="48" endX="-664" endY="368"/>
+              <bendpoint startX="416" startY="48" endX="-352" endY="368"/>
+              <bendpoint startX="416" startY="-288" endX="-352" endY="32"/>
+              <bendpoint startX="584" startY="-288" endX="-184" endY="32"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_ipma" lineColor="#b86e00" archimateElement="a_ipma">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r45" source="v12-a_ipma" target="v12-s_met" archimateRelationship="r45"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_ectl" archimateElement="a_ectl">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r47" source="v12-a_ectl" target="v12-s_nm" archimateRelationship="r47"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r49" source="v12-a_ectl" target="v12-s_crco" archimateRelationship="r49">
+              <bendpoint startX="104" endX="-104" endY="-96"/>
+              <bendpoint startX="104" startY="96" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_met" targetConnections="v12-r45" lineColor="#b86e00" archimateElement="s_met">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r46" source="v12-s_met" target="v12-a_nav" archimateRelationship="r46">
+              <bendpoint startX="208" endX="-352" endY="416"/>
+              <bendpoint startX="208" startY="-384" endX="-352" endY="32"/>
+              <bendpoint startX="376" startY="-384" endX="-184" endY="32"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_nm" targetConnections="v12-r47" archimateElement="s_nm">
+            <bounds x="16" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r48" source="v12-s_nm" target="v12-a_nav" archimateRelationship="r48">
+              <bendpoint startX="96" startY="16" endX="-672" endY="528"/>
+              <bendpoint startX="104" startY="16" endX="-664" endY="528"/>
+              <bendpoint startX="104" startY="48" endX="-664" endY="560"/>
+              <bendpoint startX="416" startY="48" endX="-352" endY="560"/>
+              <bendpoint startX="416" startY="-480" endX="-352" endY="32"/>
+              <bendpoint startX="584" startY="-480" endX="-184" endY="32"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_crco" targetConnections="v12-r49" archimateElement="s_crco">
+            <bounds x="224" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r50" source="v12-s_crco" target="v12-a_nav" archimateRelationship="r50">
+              <bendpoint startX="208" endX="-352" endY="512"/>
+              <bendpoint startX="208" startY="-480" endX="-352" endY="32"/>
+              <bendpoint startX="376" startY="-480" endX="-184" endY="32"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_man" archimateElement="g1_man" type="1">
+          <bounds x="592" y="608" width="624" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-m_est" targetConnections="v12-r22" archimateElement="m_est" type="1">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r17" source="v12-m_est" target="v12-a_nav" archimateRelationship="r17">
+              <bendpoint startX="104" endX="-104" endY="-320"/>
+              <bendpoint startX="104" startY="144" endX="-104" endY="-176"/>
+              <bendpoint startX="208" startY="144" endY="-176"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-m_desig" archimateElement="m_desig" type="1">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r18" source="v12-m_desig" target="v12-a_nav" archimateRelationship="r18">
+              <bendpoint startY="48" endY="-272"/>
+              <bendpoint startX="104" startY="48" endX="104" endY="-272"/>
+              <bendpoint startX="104" startY="144" endX="104" endY="-176"/>
+              <bendpoint startY="144" endY="-176"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-m_rpna" targetConnections="v12-r23" archimateElement="m_rpna" type="1">
+            <bounds x="432" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r19" source="v12-m_rpna" target="v12-a_nav" archimateRelationship="r19">
+              <bendpoint startY="144" endX="208" endY="-176"/>
+              <bendpoint startX="-208" startY="144" endY="-176"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-m_taxas" archimateElement="m_taxas" type="1">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r20" source="v12-m_taxas" target="v12-a_nav" archimateRelationship="r20">
+              <bendpoint startY="48" endX="-208" endY="-176"/>
+              <bendpoint startX="208" startY="48" endY="-176"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-m_swfab" lineColor="#b86e00" archimateElement="m_swfab" type="1">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r21" source="v12-m_swfab" target="v12-a_nav" archimateRelationship="r21"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-a_nav" targetConnections="v12-r17 v12-r18 v12-r19 v12-r20 v12-r21 v12-r25 v12-r27 v12-r29 v12-r31 v12-r46 v12-r48 v12-r50 v12-r52 v12-r54 v12-r32" archimateElement="a_nav">
+          <bounds x="728" y="928" width="352" height="128"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r33" source="v12-a_nav" target="v12-s_ats" archimateRelationship="r33">
+            <bendpoint startX="184" startY="8" endX="-448" endY="96"/>
+            <bendpoint startX="528" startY="8" endX="-104" endY="96"/>
+            <bendpoint startX="528" startY="-88" endX="-104"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r34" source="v12-a_nav" target="v12-s_fis" archimateRelationship="r34">
+            <bendpoint startX="184" startY="8" endX="-656" endY="96"/>
+            <bendpoint startX="520" startY="8" endX="-320" endY="96"/>
+            <bendpoint startX="520" startY="-168" endX="-320" endY="-80"/>
+            <bendpoint startX="736" startY="-168" endX="-104" endY="-80"/>
+            <bendpoint startX="736" startY="-104" endX="-104" endY="-16"/>
+            <bendpoint startX="744" startY="-104" endX="-96" endY="-16"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r35" source="v12-a_nav" target="v12-s_ais" archimateRelationship="r35">
+            <bendpoint startX="184" startY="8" endX="-448"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r36" source="v12-a_nav" target="v12-s_cns" archimateRelationship="r36">
+            <bendpoint startX="184" startY="8" endX="-656"/>
+            <bendpoint startX="528" startY="8" endX="-312"/>
+            <bendpoint startX="528" startY="56" endX="-312" endY="48"/>
+            <bendpoint startX="736" startY="56" endX="-104" endY="48"/>
+            <bendpoint startX="736" startY="24" endX="-104" endY="16"/>
+            <bendpoint startX="744" startY="24" endX="-96" endY="16"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r37" source="v12-a_nav" target="v12-s_atfcm" archimateRelationship="r37">
+            <bendpoint startX="184" startY="8" endX="-448" endY="-96"/>
+            <bendpoint startX="528" startY="8" endX="-104" endY="-96"/>
+            <bendpoint startX="528" startY="104" endX="-104"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v12-r38" source="v12-a_nav" target="v12-s_asm" archimateRelationship="r38">
+            <bendpoint startX="184" startY="8" endX="-656" endY="-96"/>
+            <bendpoint startX="528" startY="8" endX="-312" endY="-96"/>
+            <bendpoint startX="528" startY="56" endX="-312" endY="-48"/>
+            <bendpoint startX="736" startY="56" endX="-104" endY="-48"/>
+            <bendpoint startX="736" startY="88" endX="-104" endY="-16"/>
+            <bendpoint startX="744" startY="88" endX="-96" endY="-16"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_cert" archimateElement="g1_cert" type="1">
+          <bounds x="592" y="1168" width="624" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-k_atmans" targetConnections="v12-r24" archimateElement="k_atmans" type="1">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r25" source="v12-k_atmans" target="v12-a_nav" archimateRelationship="r25">
+              <bendpoint startY="-240" endX="-208"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-k_atco" targetConnections="v12-r26" archimateElement="k_atco" type="1">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r27" source="v12-k_atco" target="v12-a_nav" archimateRelationship="r27"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-k_ling" targetConnections="v12-r28" archimateElement="k_ling" type="1">
+            <bounds x="432" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r29" source="v12-k_ling" target="v12-a_nav" archimateRelationship="r29">
+              <bendpoint startY="-240" endX="208"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-k_fpd" targetConnections="v12-r30" archimateElement="k_fpd" type="1">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r31" source="v12-k_fpd" target="v12-a_nav" archimateRelationship="r31">
+              <bendpoint startY="-48" endX="-208" endY="288"/>
+              <bendpoint startX="-112" startY="-48" endX="-320" endY="288"/>
+              <bendpoint startX="-112" startY="-176" endX="-320" endY="160"/>
+              <bendpoint startY="-176" endX="-208" endY="160"/>
+              <bendpoint startY="-336" endX="-208"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-k_iso" archimateElement="k_iso" type="1">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r32" source="v12-k_iso" target="v12-a_nav" archimateRelationship="r32">
+              <bendpoint startY="-48" endY="288"/>
+              <bendpoint startX="-104" startY="-48" endX="-104" endY="288"/>
+              <bendpoint startX="-104" startY="-256" endX="-104" endY="80"/>
+              <bendpoint startX="-8" startY="-256" endX="-8" endY="80"/>
+              <bendpoint startX="-8" startY="-264" endX="-8" endY="72"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_srv" archimateElement="g1_srv" type="1">
+          <bounds x="1432" y="840" width="416" height="304"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_ats" targetConnections="v12-r33" archimateElement="s_ats">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r39" source="v12-s_ats" target="v12-a_users" archimateRelationship="r39">
+              <bendpoint startX="104" endX="-456" endY="-48"/>
+              <bendpoint startX="104" startY="48" endX="-456"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r43" source="v12-s_ats" target="v12-a_aero" archimateRelationship="r43">
+              <bendpoint startX="104" endX="-456" endY="-144"/>
+              <bendpoint startX="104" startY="144" endX="-456"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_fis" targetConnections="v12-r34" archimateElement="s_fis">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r40" source="v12-s_fis" target="v12-a_users" archimateRelationship="r40">
+              <bendpoint startX="240" endX="-112" endY="-48"/>
+              <bendpoint startX="240" startY="48" endX="-112"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_ais" targetConnections="v12-r35" archimateElement="s_ais">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r41" source="v12-s_ais" target="v12-a_users" archimateRelationship="r41">
+              <bendpoint startX="104" endX="-456" endY="48"/>
+              <bendpoint startX="104" startY="-48" endX="-456"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r44" source="v12-s_ais" target="v12-a_aero" archimateRelationship="r44">
+              <bendpoint startX="104" endX="-456" endY="-48"/>
+              <bendpoint startX="104" startY="48" endX="-456"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_cns" targetConnections="v12-r36" archimateElement="s_cns">
+            <bounds x="224" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_atfcm" targetConnections="v12-r37" archimateElement="s_atfcm">
+            <bounds x="16" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r42" source="v12-s_atfcm" target="v12-a_users" archimateRelationship="r42">
+              <bendpoint startX="104" endX="-456" endY="144"/>
+              <bendpoint startX="104" startY="64" endX="-456" endY="208"/>
+              <bendpoint startX="312" startY="64" endX="-248" endY="208"/>
+              <bendpoint startX="312" startY="-144" endX="-248"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-s_asm" targetConnections="v12-r38 v12-r53" archimateElement="s_asm">
+            <bounds x="224" y="224" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_cli" archimateElement="g1_cli" type="1">
+          <bounds x="1992" y="888" width="208" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_users" targetConnections="v12-r39 v12-r40 v12-r41 v12-r42" archimateElement="a_users">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-rx1" source="v12-a_users" target="v12-d_cap" archimateRelationship="rx1">
+              <bendpoint startX="-96" startY="-16" endX="320" endY="616"/>
+              <bendpoint startX="-208" startY="-16" endX="208" endY="616"/>
+              <bendpoint startX="-208" startY="-584" endX="208" endY="48"/>
+              <bendpoint startX="-416" startY="-584" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-rx2" source="v12-a_users" target="v12-d_cost" archimateRelationship="rx2">
+              <bendpoint startX="-96" startY="-16" endX="112" endY="616"/>
+              <bendpoint startX="-208" startY="-16" endY="616"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_aero" targetConnections="v12-r43 v12-r44" archimateElement="a_aero">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-rx3" source="v12-a_aero" target="v12-d_cap" archimateRelationship="rx3">
+              <bendpoint startX="-96" startY="-16" endX="320" endY="712"/>
+              <bendpoint startX="-224" startY="-16" endX="192" endY="712"/>
+              <bendpoint startX="-224" startY="-680" endX="192" endY="48"/>
+              <bendpoint startX="-416" startY="-680" endY="48"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_coo" archimateElement="g1_coo" type="1">
+          <bounds x="1432" y="1288" width="624" height="112"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_fa" archimateElement="a_fa">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r53" source="v12-a_fa" target="v12-s_asm" archimateRelationship="r53">
+              <bendpoint startY="-208" endX="-208" endY="48"/>
+              <bendpoint startX="208" startY="-208" endY="48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-a_viz" archimateElement="a_viz">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r54" source="v12-a_viz" target="v12-a_nav" archimateRelationship="r54">
+              <bendpoint startX="-104" endX="736" endY="360"/>
+              <bendpoint startX="-104" startY="48" endX="736" endY="408"/>
+              <bendpoint startX="-520" startY="48" endX="320" endY="408"/>
+              <bendpoint startX="-520" startY="-328" endX="320" endY="32"/>
+              <bendpoint startX="-656" startY="-328" endX="184" endY="32"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v12-g1_mot" archimateElement="g1_mot" type="1">
+          <bounds x="1368" y="160" width="832" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_sec" archimateElement="d_sec">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_cont" archimateElement="d_cont">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_civmil" archimateElement="d_civmil">
+            <bounds x="432" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-g_rp4" targetConnections="v12-r1 v12-r2 v12-r3 v12-r4 v12-r5" archimateElement="g_rp4">
+            <bounds x="640" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_safety" archimateElement="d_safety">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r1" source="v12-d_safety" target="v12-g_rp4" archimateRelationship="r1">
+              <bendpoint startX="104" endX="-520" endY="96"/>
+              <bendpoint startX="104" startY="-48" endX="-520" endY="48"/>
+              <bendpoint startX="520" startY="-48" endX="-104" endY="48"/>
+              <bendpoint startX="520" startY="-96" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_cap" targetConnections="v12-rx1 v12-rx3" archimateElement="d_cap">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r2" source="v12-d_cap" target="v12-g_rp4" archimateRelationship="r2">
+              <bendpoint startX="104" endX="-312" endY="96"/>
+              <bendpoint startX="104" startY="-48" endX="-312" endY="48"/>
+              <bendpoint startX="312" startY="-48" endX="-104" endY="48"/>
+              <bendpoint startX="312" startY="-96" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_cost" targetConnections="v12-rx2" archimateElement="d_cost">
+            <bounds x="432" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r3" source="v12-d_cost" target="v12-g_rp4" archimateRelationship="r3">
+              <bendpoint startX="104" endX="-104" endY="96"/>
+              <bendpoint startX="104" startY="-96" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v12-d_env" archimateElement="d_env">
+            <bounds x="640" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v12-r4" source="v12-d_env" target="v12-g_rp4" archimateRelationship="r4"/>
+          </child>
+        </child>
+      </element>
+    </folder>
+    <folder name="Vista 2 – Vista interna" id="fld-v2">
+      <element xsi:type="archimate:ArchimateDiagramModel" name="2.1 Vista interna da NAV Portugal – relações entre agrupamentos" id="v21">
+        <child xsi:type="archimate:Note" id="v21-n21" textAlignment="1">
+          <bounds x="48" y="48" width="1400" height="61"/>
+          <content>2.1 Vista interna da NAV Portugal (governação, gestão, operação e MARIA) – relações entre agrupamentos
+Aninhamento = composição/agregação/atribuição (ex.: SGI agrega SMS, SGQ, SGSI, ambiente e SST; NAV compõe os órgãos e desempenha os papéis). Só se mostram relações individuais quando não se aplicam ao agrupamento. Estado: «a confirmar», «previsto», «proposta» e «hipótese» no nome do elemento; relações a roxo = hipótese do projeto, a laranja = a confirmar. Propriedades Estado e Fonte em cada elemento e relação.</content>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_ref" targetConnections="v21-gr201" archimateElement="g2_ref" type="1">
+          <bounds x="144" y="120" width="1476" height="108"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_iso22301" archimateElement="c_iso22301">
+            <bounds x="376" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_partis" archimateElement="c_partis">
+            <bounds x="916" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_nis2" archimateElement="c_nis2">
+            <bounds x="1096" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_373" targetConnections="v21-r104" archimateElement="c_373">
+            <bounds x="1276" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_iso9001" archimateElement="c_iso9001">
+            <bounds x="16" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_iso27001" archimateElement="c_iso27001">
+            <bounds x="556" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_iso14001" archimateElement="c_iso14001">
+            <bounds x="196" y="28" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-c_iso45001" archimateElement="c_iso45001">
+            <bounds x="736" y="28" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_mg" archimateElement="g2_mg" type="1">
+          <bounds x="372" y="324" width="864" height="228"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v21-gr201" source="v21-g2_mg" target="v21-g2_ref" archimateRelationship="gr201">
+            <bendpoint startX="-300" startY="-150" endX="-372" endY="110"/>
+          </sourceConnection>
+          <sourceConnection xsi:type="archimate:Connection" id="v21-gr202" fontColor="#7a3fb0" lineWidth="3" lineColor="#7a3fb0" source="v21-g2_mg" target="v21-g2_maria" archimateRelationship="gr202">
+            <bendpoint startX="36" startY="-138" endX="-688" endY="-78"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_sgi" archimateElement="mg_sgi">
+            <bounds x="16" y="24" width="620" height="180"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r84" source="v21-mg_sgi" target="v21-p_gi" archimateRelationship="r84">
+              <bendpoint startX="-278" startY="-126" endX="252" endY="-10"/>
+            </sourceConnection>
+            <child xsi:type="archimate:DiagramObject" id="v21-mg_sms" archimateElement="mg_sms">
+              <bounds x="408" y="105" width="176" height="64"/>
+              <sourceConnection xsi:type="archimate:Connection" id="v21-r90" source="v21-mg_sms" target="v21-mg_chg" archimateRelationship="r90"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-mg_sgq" archimateElement="mg_sgq">
+              <bounds x="408" y="24" width="176" height="64"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-mg_sgsi" lineColor="#b86e00" archimateElement="mg_sgsi">
+              <bounds x="17" y="24" width="192" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-mg_amb" lineColor="#b86e00" archimateElement="mg_amb">
+              <bounds x="216" y="24" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-mg_sst" lineColor="#1d4f91" archimateElement="mg_sst">
+              <bounds x="216" y="105" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«previsto»"/>
+            </child>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_chg" targetConnections="v21-r90 v21-r126" archimateElement="mg_chg">
+            <bounds x="672" y="132" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r101" source="v21-mg_chg" target="v21-bo_maria" archimateRelationship="r101">
+              <bendpoint startX="440" startY="-8" endX="-96" endY="100"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_bcm" lineColor="#b86e00" archimateElement="mg_bcm">
+            <bounds x="672" y="48" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_comp" archimateElement="mg_comp">
+            <bounds x="792" y="288" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_est" archimateElement="g2_est" type="1">
+          <bounds x="48" y="642" width="444" height="396"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v21-gr204" source="v21-g2_est" target="v21-g2_srv" archimateRelationship="gr204">
+            <bendpoint startX="6" startY="264" endX="-528" endY="36"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v21-a_nav" targetConnections="v21-r46" archimateElement="a_nav">
+            <bounds x="24" y="36" width="412" height="348"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r63" source="v21-a_nav" target="v21-u_gov" archimateRelationship="r63"/>
+            <child xsi:type="archimate:DiagramObject" id="v21-u_acclis" archimateElement="u_acclis">
+              <bounds x="216" y="48" width="176" height="64"/>
+              <sourceConnection xsi:type="archimate:Connection" id="v21-r68" source="v21-u_acclis" target="v21-f5" archimateRelationship="r68">
+                <bendpoint startX="188" startY="-2" endX="-256" endY="-44"/>
+                <bendpoint startX="188" startY="46" endX="-256" endY="4"/>
+              </sourceConnection>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-u_accsm" archimateElement="u_accsm">
+              <bounds x="216" y="194" width="176" height="64"/>
+              <sourceConnection xsi:type="archimate:Connection" id="v21-r69" source="v21-u_accsm" target="v21-f5" archimateRelationship="r69">
+                <bendpoint startX="188" startY="-16" endX="-256" endY="148"/>
+                <bendpoint startX="188" startY="-100" endX="-256" endY="4"/>
+              </sourceConnection>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-u_twr" archimateElement="u_twr">
+              <bounds x="216" y="120" width="176" height="64"/>
+              <sourceConnection xsi:type="archimate:Connection" id="v21-r70" source="v21-u_twr" target="v21-f5" archimateRelationship="r70">
+                <bendpoint startX="188" startY="-2" endX="-256" endY="28"/>
+                <bendpoint startX="188" startY="-26" endX="-256" endY="4"/>
+              </sourceConnection>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-ro_ats" archimateElement="ro_ats">
+              <bounds x="24" y="266" width="176" height="64"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-ro_cns" archimateElement="ro_cns">
+              <bounds x="24" y="194" width="176" height="64"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-ro_ais" archimateElement="ro_ais">
+              <bounds x="24" y="118" width="176" height="64"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-ro_fto" archimateElement="ro_fto">
+              <bounds x="24" y="48" width="176" height="64"/>
+            </child>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_maria" targetConnections="v21-gr202" archimateElement="g2_maria" type="1">
+          <bounds x="1296" y="288" width="514" height="180"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-bo_maria" targetConnections="v21-r103 v21-r105 v21-r106 v21-r101 id-52341dc1728f4e98973653f2a57b7de2" archimateElement="bo_maria" type="1">
+            <bounds x="259" y="60" width="228" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r104" source="v21-bo_maria" target="v21-c_373" archimateRelationship="r104"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-gr203" source="v21-bo_maria" target="v21-g2_fn" archimateRelationship="gr203">
+              <bendpoint startX="-24" startY="256" endX="636" endY="-144"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-bp_mariamnt" archimateElement="bp_mariamnt">
+            <bounds x="26" y="36" width="146" height="60"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r103" source="v21-bp_mariamnt" target="v21-bo_maria" archimateRelationship="r103"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-ap_maria" archimateElement="ap_maria" type="1">
+            <bounds x="26" y="108" width="146" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r105" source="v21-ap_maria" target="v21-bo_maria" archimateRelationship="r105"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_gov" archimateElement="g2_gov" type="1">
+          <bounds x="48" y="258" width="316" height="360"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-u_gov" targetConnections="v21-r63" archimateElement="u_gov">
+            <bounds x="28" y="276" width="208" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r82" source="v21-u_gov" target="v21-mg_ci" archimateRelationship="r82"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r83" source="v21-u_gov" target="v21-mg_audit" archimateRelationship="r83">
+              <bendpoint startX="-68" startY="-92" endX="-56" endY="64"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-p_gi" targetConnections="v21-r84" archimateElement="p_gi">
+            <bounds x="60" y="24" width="208" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_ci" targetConnections="v21-r82" archimateElement="mg_ci">
+            <bounds x="88" y="180" width="208" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-mg_audit" targetConnections="v21-r83" archimateElement="mg_audit">
+            <bounds x="17" y="108" width="208" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_fn" targetConnections="v21-gr203" archimateElement="g2_fn" type="1">
+          <bounds x="720" y="575" width="600" height="324"/>
+          <sourceConnection xsi:type="archimate:Connection" id="v21-gr205" source="v21-g2_fn" target="v21-g2_srv" archimateRelationship="gr205">
+            <bendpoint startX="-384" startY="114" endX="-150" endY="-168"/>
+          </sourceConnection>
+          <child xsi:type="archimate:DiagramObject" id="v21-f1" archimateElement="f1">
+            <bounds x="12" y="24" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f2" archimateElement="f2">
+            <bounds x="204" y="24" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f3" targetConnections="v21-r77" archimateElement="f3">
+            <bounds x="12" y="99" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f4" archimateElement="f4">
+            <bounds x="396" y="24" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f5" targetConnections="v21-r68 v21-r69 v21-r70 v21-r122" archimateElement="f5">
+            <bounds x="12" y="168" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f6" archimateElement="f6">
+            <bounds x="204" y="99" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f7" archimateElement="f7">
+            <bounds x="12" y="240" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f8" targetConnections="v21-r123" archimateElement="f8">
+            <bounds x="396" y="99" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f9" targetConnections="v21-r125" archimateElement="f9">
+            <bounds x="408" y="240" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r127" source="v21-f9" target="v21-n_cns" archimateRelationship="r127"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-f10" archimateElement="f10">
+            <bounds x="216" y="216" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r78" source="v21-f10" target="v21-f107" archimateRelationship="r78">
+              <bendpoint startX="68" startY="126" endX="-422" endY="-42"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_srv" targetConnections="v21-gr204 v21-gr205" archimateElement="g2_srv" type="1">
+          <bounds x="516" y="912" width="564" height="192"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_ats" archimateElement="s_ats">
+            <bounds x="192" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_fis" archimateElement="s_fis">
+            <bounds x="8" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_ais" archimateElement="s_ais">
+            <bounds x="192" y="108" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_cns" archimateElement="s_cns">
+            <bounds x="12" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_atfcm" archimateElement="s_atfcm">
+            <bounds x="372" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_asm" archimateElement="s_asm">
+            <bounds x="372" y="108" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_app" archimateElement="g2_app" type="1">
+          <bounds x="1392" y="675" width="418" height="224"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-ap_atm" targetConnections="v21-r124" archimateElement="ap_atm" type="1">
+            <bounds x="24" y="45" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r122" source="v21-ap_atm" target="v21-f5" archimateRelationship="r122">
+              <bendpoint startX="-16" startY="-188" endX="-76" endY="184"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r123" source="v21-ap_atm" target="v21-f8" archimateRelationship="r123"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-ap_prob" archimateElement="ap_prob" type="1">
+            <bounds x="228" y="45" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r106" source="v21-ap_prob" target="v21-bo_maria" archimateRelationship="r106">
+              <bendpoint startX="44" startY="-188" endX="84" endY="184"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r125" source="v21-ap_prob" target="v21-f9" archimateRelationship="r125">
+              <bendpoint startX="-4" startY="124" endX="488" endY="28"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r126" source="v21-ap_prob" target="v21-mg_chg" archimateRelationship="r126">
+              <bendpoint startX="-16" startY="-248" endX="560" endY="16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v21-n_cns" targetConnections="v21-r127" archimateElement="n_cns" type="1">
+            <bounds x="12" y="129" width="204" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r124" source="v21-n_cns" target="v21-ap_atm" archimateRelationship="r124"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_ext" targetConnections="id-0a90d82564ac42e9bb4f83de54be5898" archimateElement="g2_ext" type="1">
+          <bounds x="504" y="564" width="208" height="112"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-486921e8564f480ab41620bf46330835" source="v21-g2_ext" target="v21-s_met" archimateRelationship="id-19eae35ef88449dc8cb6090a8334035b"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-s_met" targetConnections="id-486921e8564f480ab41620bf46330835" lineColor="#b86e00" archimateElement="s_met">
+            <bounds x="12" y="36" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r46" source="v21-s_met" target="v21-a_nav" archimateRelationship="r46">
+              <bendpoint startX="-28" startY="88" endX="298" endY="-132"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v21-r77" source="v21-s_met" target="v21-f3" archimateRelationship="r77">
+              <bendpoint startX="32" startY="88" endX="-184" endY="-10"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="id-0a90d82564ac42e9bb4f83de54be5898" source="v21-s_met" target="v21-g2_ext" archimateRelationship="id-efa43c64b56e429b94ccae8b51994dc8"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v21-g2_f107" fillColor="#c0c0c0" archimateElement="g2_f107" type="1">
+          <bounds x="1210" y="912" width="600" height="144"/>
+          <child xsi:type="archimate:DiagramObject" id="v21-f107" targetConnections="v21-r78" fillColor="#ffffff" archimateElement="f107">
+            <bounds x="22" y="24" width="566" height="108"/>
+            <child xsi:type="archimate:DiagramObject" id="v21-f1071" lineColor="#2c6a1b" fillColor="#ffffff" archimateElement="f1071">
+              <bounds x="12" y="24" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-f1072" lineColor="#2c6a1b" fillColor="#ffffff" archimateElement="f1072">
+              <bounds x="192" y="24" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v21-f1073" lineColor="#2c6a1b" fillColor="#ffffff" archimateElement="f1073">
+              <bounds x="372" y="16" width="176" height="72"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-960376c206424014b5b1cc2c3dbb314e" archimateElement="mg_comp">
+          <bounds x="1632" y="216" width="132" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-52341dc1728f4e98973653f2a57b7de2" source="id-960376c206424014b5b1cc2c3dbb314e" target="v21-bo_maria" archimateRelationship="r102"/>
+        </child>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="2.2 Vista interna da NAV Portugal – todas as relações entre elementos" id="v22">
+        <child xsi:type="archimate:Note" id="v22-n22" textAlignment="1">
+          <bounds x="32" y="24" width="1400" height="96"/>
+          <content>2.2 Vista interna da NAV Portugal (governação, gestão, operação e MARIA) – todas as relações entre elementos individuais
+Estado: «a confirmar», «previsto», «proposta» e «hipótese» no nome do elemento; relações a roxo = hipótese do projeto, a laranja = a confirmar. Propriedades Estado e Fonte em cada elemento e relação.</content>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_ref" archimateElement="g2_ref" type="1">
+          <bounds x="32" y="160" width="1040" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_iso22301" targetConnections="v22-r99" archimateElement="c_iso22301">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_partis" targetConnections="v22-r95" archimateElement="c_partis">
+            <bounds x="432" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_nis2" targetConnections="v22-r96" archimateElement="c_nis2">
+            <bounds x="640" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_373" targetConnections="v22-r92 v22-r104" archimateElement="c_373">
+            <bounds x="16" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_iso9001" targetConnections="v22-r93" archimateElement="c_iso9001">
+            <bounds x="224" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_iso27001" targetConnections="v22-r94" archimateElement="c_iso27001">
+            <bounds x="432" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_iso14001" targetConnections="v22-r97" archimateElement="c_iso14001">
+            <bounds x="640" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-c_iso45001" targetConnections="v22-r98" archimateElement="c_iso45001">
+            <bounds x="848" y="128" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_mg" archimateElement="g2_mg" type="1">
+          <bounds x="32" y="512" width="1040" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_sms" targetConnections="v22-r85" archimateElement="mg_sms">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r90" source="v22-mg_sms" target="v22-mg_chg" archimateRelationship="r90"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r92" source="v22-mg_sms" target="v22-c_373" archimateRelationship="r92"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_sgq" targetConnections="v22-r86" archimateElement="mg_sgq">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r93" source="v22-mg_sgq" target="v22-c_iso9001" archimateRelationship="r93"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r109" fontColor="#7a3fb0" lineColor="#7a3fb0" source="v22-mg_sgq" target="v22-bo_maria" archimateRelationship="r109">
+              <bendpoint startX="8" startY="-40" endX="-984" endY="-40"/>
+              <bendpoint startX="8" startY="-96" endX="-984" endY="-96"/>
+              <bendpoint startX="848" startY="-96" endX="-144" endY="-96"/>
+              <bendpoint startX="848" startY="-8" endX="-144" endY="-8"/>
+              <bendpoint startX="880" startY="-8" endX="-112" endY="-8"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_sgsi" targetConnections="v22-r87" lineColor="#b86e00" archimateElement="mg_sgsi">
+            <bounds x="432" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r94" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_sgsi" target="v22-c_iso27001" archimateRelationship="r94"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r95" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_sgsi" target="v22-c_partis" archimateRelationship="r95">
+              <bendpoint startX="8" startY="-40" endX="8" endY="312"/>
+              <bendpoint startX="8" startY="-80" endX="8" endY="272"/>
+              <bendpoint startX="104" startY="-80" endX="104" endY="272"/>
+              <bendpoint startX="104" startY="-304" endX="104" endY="48"/>
+              <bendpoint startY="-304" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r96" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_sgsi" target="v22-c_nis2" archimateRelationship="r96">
+              <bendpoint startX="8" startY="-40" endX="-200" endY="312"/>
+              <bendpoint startX="8" startY="-80" endX="-200" endY="272"/>
+              <bendpoint startX="104" startY="-80" endX="-104" endY="272"/>
+              <bendpoint startX="104" startY="-352" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r107" fontColor="#7a3fb0" lineColor="#7a3fb0" source="v22-mg_sgsi" target="v22-bo_maria" archimateRelationship="r107">
+              <bendpoint startX="96" startY="-16" endX="-688" endY="-16"/>
+              <bendpoint startX="104" startY="-16" endX="-680" endY="-16"/>
+              <bendpoint startX="104" startY="-80" endX="-680" endY="-80"/>
+              <bendpoint startX="656" startY="-80" endX="-128" endY="-80"/>
+              <bendpoint startX="656" startY="-16" endX="-128" endY="-16"/>
+              <bendpoint startX="672" startY="-16" endX="-112" endY="-16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_amb" targetConnections="v22-r88" lineColor="#b86e00" archimateElement="mg_amb">
+            <bounds x="640" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r97" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_amb" target="v22-c_iso14001" archimateRelationship="r97"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_sst" targetConnections="v22-r89" lineColor="#1d4f91" archimateElement="mg_sst">
+            <bounds x="848" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«previsto»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r98" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_sst" target="v22-c_iso45001" archimateRelationship="r98"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_chg" targetConnections="v22-r90 v22-r126" archimateElement="mg_chg">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r101" source="v22-mg_chg" target="v22-bo_maria" archimateRelationship="r101">
+              <bendpoint startY="80" endX="-1200" endY="176"/>
+              <bendpoint startX="1056" startY="80" endX="-144" endY="176"/>
+              <bendpoint startX="1056" startY="-64" endX="-144" endY="32"/>
+              <bendpoint startX="1080" startY="-64" endX="-120" endY="32"/>
+              <bendpoint startX="1080" startY="-80" endX="-120" endY="16"/>
+              <bendpoint startX="1088" startY="-80" endX="-112" endY="16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_bcm" lineColor="#b86e00" archimateElement="mg_bcm">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r99" fontColor="#b86e00" lineColor="#b86e00" source="v22-mg_bcm" target="v22-c_iso22301" archimateRelationship="r99">
+              <bendpoint startY="-48" endY="400"/>
+              <bendpoint startX="104" startY="-48" endX="104" endY="400"/>
+              <bendpoint startX="104" startY="-400" endX="104" endY="48"/>
+              <bendpoint startY="-400" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r108" fontColor="#7a3fb0" lineColor="#7a3fb0" source="v22-mg_bcm" target="v22-bo_maria" archimateRelationship="r108">
+              <bendpoint startX="104" endX="-888" endY="96"/>
+              <bendpoint startX="104" startY="64" endX="-888" endY="160"/>
+              <bendpoint startX="808" startY="64" endX="-184" endY="160"/>
+              <bendpoint startX="808" startY="-88" endX="-184" endY="8"/>
+              <bendpoint startX="880" startY="-88" endX="-112" endY="8"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_comp" archimateElement="mg_comp">
+            <bounds x="432" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r102" source="v22-mg_comp" target="v22-bo_maria" archimateRelationship="r102">
+              <bendpoint startX="96" startY="-16" endX="-688" endY="80"/>
+              <bendpoint startX="296" startY="-16" endX="-488" endY="80"/>
+              <bendpoint startX="296" startY="-48" endX="-488" endY="48"/>
+              <bendpoint startX="632" startY="-48" endX="-152" endY="48"/>
+              <bendpoint startX="632" startY="-80" endX="-152" endY="16"/>
+              <bendpoint startX="672" startY="-80" endX="-112" endY="16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_sgi" archimateElement="mg_sgi">
+            <bounds x="848" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r84" source="v22-mg_sgi" target="v22-p_gi" archimateRelationship="r84">
+              <bendpoint startX="96" startY="-16" endX="-512" endY="432"/>
+              <bendpoint startX="200" startY="-16" endX="-408" endY="432"/>
+              <bendpoint startX="200" startY="-400" endX="-408" endY="48"/>
+              <bendpoint startX="608" startY="-400" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r85" source="v22-mg_sgi" target="v22-mg_sms" archimateRelationship="r85">
+              <bendpoint startX="-312" endX="520" endY="96"/>
+              <bendpoint startX="-312" startY="48" endX="520" endY="144"/>
+              <bendpoint startX="-728" startY="48" endX="104" endY="144"/>
+              <bendpoint startX="-728" startY="-96" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r86" source="v22-mg_sgi" target="v22-mg_sgq" archimateRelationship="r86">
+              <bendpoint startX="-312" endX="312" endY="96"/>
+              <bendpoint startX="-312" startY="-48" endX="312" endY="48"/>
+              <bendpoint startX="-520" startY="-48" endX="104" endY="48"/>
+              <bendpoint startX="-520" startY="-80" endX="104" endY="16"/>
+              <bendpoint startX="-528" startY="-80" endX="96" endY="16"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r87" source="v22-mg_sgi" target="v22-mg_sgsi" archimateRelationship="r87">
+              <bendpoint startX="-312" endX="104" endY="96"/>
+              <bendpoint startX="-312" startY="-96" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r88" source="v22-mg_sgi" target="v22-mg_amb" archimateRelationship="r88">
+              <bendpoint startX="-104" endX="104" endY="96"/>
+              <bendpoint startX="-104" startY="-96" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r89" fontColor="#1d4f91" lineColor="#1d4f91" source="v22-mg_sgi" target="v22-mg_sst" archimateRelationship="r89"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r110" fontColor="#7a3fb0" lineColor="#7a3fb0" source="v22-mg_sgi" target="v22-bo_maria" archimateRelationship="r110">
+              <bendpoint startX="232" endX="-136" endY="96"/>
+              <bendpoint startX="232" startY="-96" endX="-136"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_est" archimateElement="g2_est" type="1">
+          <bounds x="32" y="864" width="832" height="304"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-a_nav" targetConnections="v22-r46" archimateElement="a_nav">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r33" source="v22-a_nav" target="v22-s_ats" archimateRelationship="r33">
+              <bendpoint startX="96" startY="16" endX="-392" endY="-576"/>
+              <bendpoint startX="104" startY="16" endX="-384" endY="-576"/>
+              <bendpoint startX="104" startY="144" endX="-384" endY="-448"/>
+              <bendpoint startX="312" startY="144" endX="-176" endY="-448"/>
+              <bendpoint startX="312" startY="592" endX="-176"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r34" source="v22-a_nav" target="v22-s_fis" archimateRelationship="r34">
+              <bendpoint startX="96" startY="16" endX="-600" endY="-576"/>
+              <bendpoint startX="104" startY="16" endX="-592" endY="-576"/>
+              <bendpoint startX="104" startY="144" endX="-592" endY="-448"/>
+              <bendpoint startX="696" startY="144" endY="-448"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r35" source="v22-a_nav" target="v22-s_ais" archimateRelationship="r35">
+              <bendpoint startX="96" startY="16" endX="-808" endY="-576"/>
+              <bendpoint startX="104" startY="16" endX="-800" endY="-576"/>
+              <bendpoint startX="104" startY="640" endX="-800" endY="48"/>
+              <bendpoint startX="800" startY="640" endX="-104" endY="48"/>
+              <bendpoint startX="800" startY="608" endX="-104" endY="16"/>
+              <bendpoint startX="808" startY="608" endX="-96" endY="16"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r36" source="v22-a_nav" target="v22-s_cns" archimateRelationship="r36">
+              <bendpoint startX="96" startY="16" endX="-392" endY="-672"/>
+              <bendpoint startX="104" startY="16" endX="-384" endY="-672"/>
+              <bendpoint startX="104" startY="688" endX="-384"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r37" source="v22-a_nav" target="v22-s_atfcm" archimateRelationship="r37">
+              <bendpoint startX="96" startY="16" endX="-600" endY="-672"/>
+              <bendpoint startX="104" startY="16" endX="-592" endY="-672"/>
+              <bendpoint startX="104" startY="736" endX="-592" endY="48"/>
+              <bendpoint startX="592" startY="736" endX="-104" endY="48"/>
+              <bendpoint startX="592" startY="704" endX="-104" endY="16"/>
+              <bendpoint startX="600" startY="704" endX="-96" endY="16"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r38" source="v22-a_nav" target="v22-s_asm" archimateRelationship="r38">
+              <bendpoint startX="96" startY="16" endX="-808" endY="-672"/>
+              <bendpoint startX="104" startY="16" endX="-800" endY="-672"/>
+              <bendpoint startX="104" startY="736" endX="-800" endY="48"/>
+              <bendpoint startX="800" startY="736" endX="-104" endY="48"/>
+              <bendpoint startX="800" startY="688" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r56" source="v22-a_nav" target="v22-ro_ats" archimateRelationship="r56">
+              <bendpoint startX="8" startY="40" endX="216" endY="-152"/>
+              <bendpoint startX="8" startY="48" endX="216" endY="-144"/>
+              <bendpoint startX="104" startY="48" endX="312" endY="-144"/>
+              <bendpoint startX="104" startY="144" endX="312" endY="-48"/>
+              <bendpoint startX="-104" startY="144" endX="104" endY="-48"/>
+              <bendpoint startX="-104" startY="192" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r57" source="v22-a_nav" target="v22-ro_cns" archimateRelationship="r57">
+              <bendpoint startX="8" startY="40" endX="8" endY="-152"/>
+              <bendpoint startX="8" startY="48" endX="8" endY="-144"/>
+              <bendpoint startX="104" startY="48" endX="104" endY="-144"/>
+              <bendpoint startX="104" startY="144" endX="104" endY="-48"/>
+              <bendpoint startY="144" endY="-48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r58" source="v22-a_nav" target="v22-ro_ais" archimateRelationship="r58">
+              <bendpoint startX="96" startY="16" endX="-112" endY="-176"/>
+              <bendpoint startX="104" startY="16" endX="-104" endY="-176"/>
+              <bendpoint startX="104" startY="192" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r59" source="v22-a_nav" target="v22-ro_fto" archimateRelationship="r59">
+              <bendpoint startX="96" startY="16" endX="-320" endY="-176"/>
+              <bendpoint startX="104" startY="16" endX="-312" endY="-176"/>
+              <bendpoint startX="104" startY="144" endX="-312" endY="-48"/>
+              <bendpoint startX="312" startY="144" endX="-104" endY="-48"/>
+              <bendpoint startX="312" startY="192" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r60" source="v22-a_nav" target="v22-u_acclis" archimateRelationship="r60">
+              <bendpoint startX="-104" endX="104" endY="-96"/>
+              <bendpoint startX="-104" startY="96" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r61" source="v22-a_nav" target="v22-u_accsm" archimateRelationship="r61"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r62" source="v22-a_nav" target="v22-u_twr" archimateRelationship="r62">
+              <bendpoint startX="208" endY="-96"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r63" source="v22-a_nav" target="v22-u_gov" archimateRelationship="r63">
+              <bendpoint startX="776" endX="-216" endY="704"/>
+              <bendpoint startX="776" startY="-704" endX="-216"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-u_acclis" targetConnections="v22-r60" archimateElement="u_acclis">
+            <bounds x="16" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r68" source="v22-u_acclis" target="v22-f5" archimateRelationship="r68">
+              <bendpoint startY="-64" endX="-2016" endY="32"/>
+              <bendpoint startX="88" startY="-64" endX="-1928" endY="32"/>
+              <bendpoint startX="88" startY="-224" endX="-1928" endY="-128"/>
+              <bendpoint startX="1912" startY="-224" endX="-104" endY="-128"/>
+              <bendpoint startX="1912" startY="-112" endX="-104" endY="-16"/>
+              <bendpoint startX="1920" startY="-112" endX="-96" endY="-16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-u_accsm" targetConnections="v22-r61" archimateElement="u_accsm">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r69" source="v22-u_accsm" target="v22-f5" archimateRelationship="r69">
+              <bendpoint startX="-96" startY="-16" endX="-1904" endY="80"/>
+              <bendpoint startX="-104" startY="-16" endX="-1912" endY="80"/>
+              <bendpoint startX="-104" startY="-56" endX="-1912" endY="40"/>
+              <bendpoint startX="-120" startY="-56" endX="-1928" endY="40"/>
+              <bendpoint startX="-120" startY="-224" endX="-1928" endY="-128"/>
+              <bendpoint startX="1704" startY="-224" endX="-104" endY="-128"/>
+              <bendpoint startX="1704" startY="-112" endX="-104" endY="-16"/>
+              <bendpoint startX="1712" startY="-112" endX="-96" endY="-16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-u_twr" targetConnections="v22-r62" archimateElement="u_twr">
+            <bounds x="432" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r70" source="v22-u_twr" target="v22-f5" archimateRelationship="r70">
+              <bendpoint startX="624" endX="-976" endY="96"/>
+              <bendpoint startX="624" startY="-224" endX="-976" endY="-128"/>
+              <bendpoint startX="1496" startY="-224" endX="-104" endY="-128"/>
+              <bendpoint startX="1496" startY="-112" endX="-104" endY="-16"/>
+              <bendpoint startX="1504" startY="-112" endX="-96" endY="-16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ro_ats" targetConnections="v22-r56" archimateElement="ro_ats">
+            <bounds x="16" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r64" source="v22-ro_ats" target="v22-s_ats" archimateRelationship="r64">
+              <bendpoint startX="96" startY="16" endX="-600" endY="-384"/>
+              <bendpoint startX="104" startY="16" endX="-592" endY="-384"/>
+              <bendpoint startX="104" startY="48" endX="-592" endY="-352"/>
+              <bendpoint startX="520" startY="48" endX="-176" endY="-352"/>
+              <bendpoint startX="520" startY="400" endX="-176"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r65" source="v22-ro_ats" target="v22-s_fis" archimateRelationship="r65">
+              <bendpoint startX="96" startY="16" endX="-808" endY="-384"/>
+              <bendpoint startX="104" startY="16" endX="-800" endY="-384"/>
+              <bendpoint startX="104" startY="48" endX="-800" endY="-352"/>
+              <bendpoint startX="904" startY="48" endY="-352"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ro_cns" targetConnections="v22-r57" archimateElement="ro_cns">
+            <bounds x="224" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r66" source="v22-ro_cns" target="v22-s_cns" archimateRelationship="r66">
+              <bendpoint startY="496" endX="-488"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ro_ais" targetConnections="v22-r58" archimateElement="ro_ais">
+            <bounds x="432" y="224" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r67" source="v22-ro_ais" target="v22-s_ais" archimateRelationship="r67">
+              <bendpoint startY="448" endX="-696" endY="48"/>
+              <bendpoint startX="592" startY="448" endX="-104" endY="48"/>
+              <bendpoint startX="592" startY="416" endX="-104" endY="16"/>
+              <bendpoint startX="600" startY="416" endX="-96" endY="16"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ro_fto" targetConnections="v22-r59" archimateElement="ro_fto">
+            <bounds x="640" y="224" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_maria" archimateElement="g2_maria" type="1">
+          <bounds x="1216" y="512" width="480" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-bo_maria" targetConnections="v22-r102 v22-r103 v22-r105 v22-r106 v22-r107 v22-r108 v22-r109 v22-r110 v22-r101" archimateElement="bo_maria" type="1">
+            <bounds x="16" y="32" width="208" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r104" source="v22-bo_maria" target="v22-c_373" archimateRelationship="r104">
+              <bendpoint startY="-200" endX="1200" endY="56"/>
+              <bendpoint startX="-1096" startY="-200" endX="104" endY="56"/>
+              <bendpoint startX="-1096" startY="-256" endX="104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r112" source="v22-bo_maria" target="v22-f1" archimateRelationship="r112">
+              <bendpoint startX="-8" startY="40" endX="8" endY="-312"/>
+              <bendpoint startX="-8" startY="48" endX="8" endY="-304"/>
+              <bendpoint startX="-120" startY="48" endX="-104" endY="-304"/>
+              <bendpoint startX="-120" startY="272" endX="-104" endY="-80"/>
+              <bendpoint startX="-16" startY="272" endY="-80"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r113" source="v22-bo_maria" target="v22-f2" archimateRelationship="r113">
+              <bendpoint startX="-8" startY="40" endX="-200" endY="-312"/>
+              <bendpoint startX="-8" startY="48" endX="-200" endY="-304"/>
+              <bendpoint startX="-120" startY="48" endX="-312" endY="-304"/>
+              <bendpoint startX="-120" startY="272" endX="-312" endY="-80"/>
+              <bendpoint startX="192" startY="272" endY="-80"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r114" source="v22-bo_maria" target="v22-f3" archimateRelationship="r114">
+              <bendpoint startX="-8" startY="40" endX="-408" endY="-312"/>
+              <bendpoint startX="-8" startY="48" endX="-408" endY="-304"/>
+              <bendpoint startX="-120" startY="48" endX="-520" endY="-304"/>
+              <bendpoint startX="-120" startY="272" endX="-520" endY="-80"/>
+              <bendpoint startX="-128" startY="272" endX="-528" endY="-80"/>
+              <bendpoint startX="-128" startY="400" endX="-528" endY="48"/>
+              <bendpoint startX="296" startY="400" endX="-104" endY="48"/>
+              <bendpoint startX="296" startY="352" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r115" source="v22-bo_maria" target="v22-f4" archimateRelationship="r115">
+              <bendpoint startX="-8" startY="40" endX="-616" endY="-312"/>
+              <bendpoint startX="-8" startY="48" endX="-616" endY="-304"/>
+              <bendpoint startX="-120" startY="48" endX="-728" endY="-304"/>
+              <bendpoint startX="-120" startY="272" endX="-728" endY="-80"/>
+              <bendpoint startX="-128" startY="272" endX="-736" endY="-80"/>
+              <bendpoint startX="-128" startY="400" endX="-736" endY="48"/>
+              <bendpoint startX="504" startY="400" endX="-104" endY="48"/>
+              <bendpoint startX="504" startY="352" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r116" source="v22-bo_maria" target="v22-f5" archimateRelationship="r116">
+              <bendpoint startX="-8" startY="40" endX="-824" endY="-312"/>
+              <bendpoint startX="-8" startY="48" endX="-824" endY="-304"/>
+              <bendpoint startX="-120" startY="48" endX="-936" endY="-304"/>
+              <bendpoint startX="-120" startY="272" endX="-936" endY="-80"/>
+              <bendpoint startX="-128" startY="272" endX="-944" endY="-80"/>
+              <bendpoint startX="-128" startY="400" endX="-944" endY="48"/>
+              <bendpoint startX="712" startY="400" endX="-104" endY="48"/>
+              <bendpoint startX="712" startY="352" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r117" source="v22-bo_maria" target="v22-f6" archimateRelationship="r117">
+              <bendpoint startX="-8" startY="40" endX="8" endY="-408"/>
+              <bendpoint startX="-8" startY="48" endX="8" endY="-400"/>
+              <bendpoint startX="-120" startY="48" endX="-104" endY="-400"/>
+              <bendpoint startX="-120" startY="272" endX="-104" endY="-176"/>
+              <bendpoint startX="-128" startY="272" endX="-112" endY="-176"/>
+              <bendpoint startX="-128" startY="400" endX="-112" endY="-48"/>
+              <bendpoint startX="-16" startY="400" endY="-48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r118" source="v22-bo_maria" target="v22-f7" archimateRelationship="r118">
+              <bendpoint startX="-8" startY="40" endX="-200" endY="-408"/>
+              <bendpoint startX="-8" startY="48" endX="-200" endY="-400"/>
+              <bendpoint startX="-120" startY="48" endX="-312" endY="-400"/>
+              <bendpoint startX="-120" startY="272" endX="-312" endY="-176"/>
+              <bendpoint startX="-128" startY="272" endX="-320" endY="-176"/>
+              <bendpoint startX="-128" startY="400" endX="-320" endY="-48"/>
+              <bendpoint startX="192" startY="400" endY="-48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r119" source="v22-bo_maria" target="v22-f8" archimateRelationship="r119">
+              <bendpoint startX="-8" startY="40" endX="-408" endY="-408"/>
+              <bendpoint startX="-8" startY="48" endX="-408" endY="-400"/>
+              <bendpoint startX="-120" startY="48" endX="-520" endY="-400"/>
+              <bendpoint startX="-120" startY="272" endX="-520" endY="-176"/>
+              <bendpoint startX="-128" startY="272" endX="-528" endY="-176"/>
+              <bendpoint startX="-128" startY="400" endX="-528" endY="-48"/>
+              <bendpoint startX="400" startY="400" endY="-48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r120" source="v22-bo_maria" target="v22-f9" archimateRelationship="r120">
+              <bendpoint startX="-8" startY="40" endX="-616" endY="-408"/>
+              <bendpoint startX="-8" startY="48" endX="-616" endY="-400"/>
+              <bendpoint startX="-120" startY="48" endX="-728" endY="-400"/>
+              <bendpoint startX="-120" startY="272" endX="-728" endY="-176"/>
+              <bendpoint startX="-128" startY="272" endX="-736" endY="-176"/>
+              <bendpoint startX="-128" startY="400" endX="-736" endY="-48"/>
+              <bendpoint startX="504" startY="400" endX="-104" endY="-48"/>
+              <bendpoint startX="504" startY="448" endX="-104"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r121" source="v22-bo_maria" target="v22-f10" archimateRelationship="r121">
+              <bendpoint startX="-8" startY="40" endX="-824" endY="-408"/>
+              <bendpoint startX="-8" startY="48" endX="-824" endY="-400"/>
+              <bendpoint startX="-120" startY="48" endX="-936" endY="-400"/>
+              <bendpoint startX="-120" startY="272" endX="-936" endY="-176"/>
+              <bendpoint startX="-128" startY="272" endX="-944" endY="-176"/>
+              <bendpoint startX="-128" startY="400" endX="-944" endY="-48"/>
+              <bendpoint startX="712" startY="400" endX="-104" endY="-48"/>
+              <bendpoint startX="712" startY="448" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-bp_mariamnt" archimateElement="bp_mariamnt">
+            <bounds x="256" y="32" width="208" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r103" source="v22-bp_mariamnt" target="v22-bo_maria" archimateRelationship="r103"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ap_maria" archimateElement="ap_maria" type="1">
+            <bounds x="16" y="128" width="208" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r105" source="v22-ap_maria" target="v22-bo_maria" archimateRelationship="r105"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_gov" archimateElement="g2_gov" type="1">
+          <bounds x="1216" y="160" width="480" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-u_gov" targetConnections="v22-r63" archimateElement="u_gov">
+            <bounds x="16" y="32" width="208" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r82" source="v22-u_gov" target="v22-mg_ci" archimateRelationship="r82"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r83" source="v22-u_gov" target="v22-mg_audit" archimateRelationship="r83">
+              <bendpoint startX="120" endX="-120" endY="-96"/>
+              <bendpoint startX="120" startY="96" endX="-120"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-p_gi" targetConnections="v22-r84" archimateElement="p_gi">
+            <bounds x="256" y="32" width="208" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_ci" targetConnections="v22-r82" archimateElement="mg_ci">
+            <bounds x="16" y="128" width="208" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-mg_audit" targetConnections="v22-r83" archimateElement="mg_audit">
+            <bounds x="256" y="128" width="208" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_fn" archimateElement="g2_fn" type="1">
+          <bounds x="1216" y="864" width="1040" height="448"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-f1" targetConnections="v22-r112" archimateElement="f1">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r71" source="v22-f1" target="v22-s_asm" archimateRelationship="r71">
+              <bendpoint startX="104" endX="176" endY="-688"/>
+              <bendpoint startX="104" startY="640" endX="176" endY="-48"/>
+              <bendpoint startX="-72" startY="640" endY="-48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f2" targetConnections="v22-r113" archimateElement="f2">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r72" source="v22-f2" target="v22-s_atfcm" archimateRelationship="r72">
+              <bendpoint startX="-96" startY="-16" endX="392" endY="-704"/>
+              <bendpoint startX="-104" startY="-16" endX="384" endY="-704"/>
+              <bendpoint startX="-104" startY="-96" endX="384" endY="-784"/>
+              <bendpoint startX="-592" startY="-96" endX="-104" endY="-784"/>
+              <bendpoint startX="-592" startY="688" endX="-104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f3" targetConnections="v22-r77 v22-r114" archimateElement="f3">
+            <bounds x="432" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f4" targetConnections="v22-r115" archimateElement="f4">
+            <bounds x="640" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r73" source="v22-f4" target="v22-s_ais" archimateRelationship="r73">
+              <bendpoint startX="-96" startY="-16" endX="600" endY="-608"/>
+              <bendpoint startX="-104" startY="-16" endX="592" endY="-608"/>
+              <bendpoint startX="-104" startY="-112" endX="592" endY="-704"/>
+              <bendpoint startX="-752" startY="-112" endX="-56" endY="-704"/>
+              <bendpoint startX="-752" startY="496" endX="-56" endY="-96"/>
+              <bendpoint startX="-696" startY="496" endY="-96"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f5" targetConnections="v22-r68 v22-r69 v22-r70 v22-r116 v22-r122" archimateElement="f5">
+            <bounds x="848" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r74" source="v22-f5" target="v22-s_ats" archimateRelationship="r74">
+              <bendpoint startX="128" endX="1448" endY="-592"/>
+              <bendpoint startX="128" startY="480" endX="1448" endY="-112"/>
+              <bendpoint startX="-1320" startY="480" endY="-112"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f6" targetConnections="v22-r117" archimateElement="f6">
+            <bounds x="16" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f7" targetConnections="v22-r118" archimateElement="f7">
+            <bounds x="224" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r75" source="v22-f7" target="v22-s_fis" archimateRelationship="r75">
+              <bendpoint startY="416" endX="488" endY="-80"/>
+              <bendpoint startX="-384" startY="416" endX="104" endY="-80"/>
+              <bendpoint startX="-384" startY="496" endX="104"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f8" targetConnections="v22-r119 v22-r123" archimateElement="f8">
+            <bounds x="432" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f9" targetConnections="v22-r120 v22-r125" archimateElement="f9">
+            <bounds x="640" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r76" source="v22-f9" target="v22-s_cns" archimateRelationship="r76">
+              <bendpoint startX="-96" startY="16" endX="1016" endY="-576"/>
+              <bendpoint startX="-104" startY="16" endX="1008" endY="-576"/>
+              <bendpoint startX="-104" startY="112" endX="1008" endY="-480"/>
+              <bendpoint startX="-504" startY="112" endX="608" endY="-480"/>
+              <bendpoint startX="-504" startY="656" endX="608" endY="64"/>
+              <bendpoint startX="-1112" startY="656" endY="64"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r127" source="v22-f9" target="v22-n_cns" archimateRelationship="r127">
+              <bendpoint startY="48" endX="-72" endY="-448"/>
+              <bendpoint startX="304" startY="48" endX="232" endY="-448"/>
+              <bendpoint startX="304" startY="496" endX="232"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-f10" targetConnections="v22-r121" archimateElement="f10">
+            <bounds x="848" y="128" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r78" source="v22-f10" target="v22-f107" archimateRelationship="r78">
+              <bendpoint startX="-8" startY="40" endX="8" endY="-88"/>
+              <bendpoint startX="-8" startY="88" endX="8" endY="-40"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-g2_f107" archimateElement="g2_f107" type="1">
+            <bounds x="400" y="224" width="624" height="208"/>
+            <child xsi:type="archimate:DiagramObject" id="v22-f107" targetConnections="v22-r78" archimateElement="f107">
+              <bounds x="432" y="32" width="176" height="64"/>
+              <sourceConnection xsi:type="archimate:Connection" id="v22-r79" fontColor="#2c6a1b" lineColor="#2c6a1b" source="v22-f107" target="v22-f1071" archimateRelationship="r79">
+                <bendpoint startX="-312" endX="104" endY="-96"/>
+                <bendpoint startX="-312" startY="96" endX="104"/>
+              </sourceConnection>
+              <sourceConnection xsi:type="archimate:Connection" id="v22-r80" fontColor="#2c6a1b" lineColor="#2c6a1b" source="v22-f107" target="v22-f1072" archimateRelationship="r80">
+                <bendpoint startX="-104" endX="104" endY="-96"/>
+                <bendpoint startX="-104" startY="96" endX="104"/>
+              </sourceConnection>
+              <sourceConnection xsi:type="archimate:Connection" id="v22-r81" fontColor="#2c6a1b" lineColor="#2c6a1b" source="v22-f107" target="v22-f1073" archimateRelationship="r81"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v22-f1071" targetConnections="v22-r79" lineColor="#2c6a1b" archimateElement="f1071">
+              <bounds x="16" y="128" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v22-f1072" targetConnections="v22-r80" lineColor="#2c6a1b" archimateElement="f1072">
+              <bounds x="224" y="128" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+            <child xsi:type="archimate:DiagramObject" id="v22-f1073" targetConnections="v22-r81" lineColor="#2c6a1b" archimateElement="f1073">
+              <bounds x="432" y="128" width="176" height="64"/>
+              <feature name="labelExpression" value="${name}&#xA;«proposta»"/>
+            </child>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_srv" archimateElement="g2_srv" type="1">
+          <bounds x="728" y="1456" width="624" height="208"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_ats" targetConnections="v22-r33 v22-r64 v22-r74" archimateElement="s_ats">
+            <bounds x="16" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_fis" targetConnections="v22-r34 v22-r65 v22-r75" archimateElement="s_fis">
+            <bounds x="224" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_ais" targetConnections="v22-r35 v22-r67 v22-r73" archimateElement="s_ais">
+            <bounds x="432" y="32" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_cns" targetConnections="v22-r36 v22-r66 v22-r76" archimateElement="s_cns">
+            <bounds x="16" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_atfcm" targetConnections="v22-r37 v22-r72" archimateElement="s_atfcm">
+            <bounds x="224" y="128" width="176" height="64"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_asm" targetConnections="v22-r38 v22-r71" archimateElement="s_asm">
+            <bounds x="432" y="128" width="176" height="64"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_ext" archimateElement="g2_ext" type="1">
+          <bounds x="32" y="1456" width="208" height="112"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-s_met" lineColor="#b86e00" archimateElement="s_met">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <feature name="labelExpression" value="${name}&#xA;«a confirmar»"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r46" source="v22-s_met" target="v22-a_nav" archimateRelationship="r46">
+              <bendpoint startY="-352" endX="-208" endY="240"/>
+              <bendpoint startX="-104" startY="-352" endX="-312" endY="240"/>
+              <bendpoint startX="-104" startY="-544" endX="-312" endY="48"/>
+              <bendpoint startX="200" startY="-544" endX="-8" endY="48"/>
+              <bendpoint startX="200" startY="-552" endX="-8" endY="40"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r77" source="v22-s_met" target="v22-f3" archimateRelationship="r77">
+              <bendpoint startX="504" endX="-1096" endY="592"/>
+              <bendpoint startX="504" startY="-336" endX="-1096" endY="256"/>
+              <bendpoint startX="1272" startY="-336" endX="-328" endY="256"/>
+              <bendpoint startX="1272" startY="-440" endX="-328" endY="152"/>
+              <bendpoint startX="1496" startY="-440" endX="-104" endY="152"/>
+              <bendpoint startX="1496" startY="-576" endX="-104" endY="16"/>
+              <bendpoint startX="1504" startY="-576" endX="-96" endY="16"/>
+            </sourceConnection>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="v22-g2_app" archimateElement="g2_app" type="1">
+          <bounds x="1496" y="1456" width="624" height="112"/>
+          <child xsi:type="archimate:DiagramObject" id="v22-ap_atm" targetConnections="v22-r124" archimateElement="ap_atm" type="1">
+            <bounds x="16" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r122" source="v22-ap_atm" target="v22-f5" archimateRelationship="r122">
+              <bendpoint startY="-200" endX="-552" endY="392"/>
+              <bendpoint startX="664" startY="-200" endX="112" endY="392"/>
+              <bendpoint startX="664" startY="-544" endX="112" endY="48"/>
+              <bendpoint startX="552" startY="-544" endY="48"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r123" source="v22-ap_atm" target="v22-f8" archimateRelationship="r123">
+              <bendpoint startY="-448" endX="-136" endY="48"/>
+              <bendpoint startX="136" startY="-448" endY="48"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-ap_prob" archimateElement="ap_prob" type="1">
+            <bounds x="224" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r106" source="v22-ap_prob" target="v22-bo_maria" archimateRelationship="r106">
+              <bendpoint startX="-96" startY="-16" endX="376" endY="928"/>
+              <bendpoint startX="-104" startY="-16" endX="368" endY="928"/>
+              <bendpoint startX="-104" startY="-184" endX="368" endY="760"/>
+              <bendpoint startX="-672" startY="-184" endX="-200" endY="760"/>
+              <bendpoint startX="-672" startY="-960" endX="-200" endY="-16"/>
+              <bendpoint startX="-584" startY="-960" endX="-112" endY="-16"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r125" source="v22-ap_prob" target="v22-f9" archimateRelationship="r125">
+              <bendpoint startY="-216" endX="-136" endY="280"/>
+              <bendpoint startX="-224" startY="-216" endX="-360" endY="280"/>
+              <bendpoint startX="-224" startY="-400" endX="-360" endY="96"/>
+              <bendpoint startX="-64" startY="-400" endX="-200" endY="96"/>
+              <bendpoint startX="-64" startY="-448" endX="-200" endY="48"/>
+              <bendpoint startX="128" startY="-448" endX="-8" endY="48"/>
+              <bendpoint startX="128" startY="-456" endX="-8" endY="40"/>
+            </sourceConnection>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r126" source="v22-ap_prob" target="v22-mg_chg" archimateRelationship="r126">
+              <bendpoint startY="-168" endX="1672" endY="680"/>
+              <bendpoint startX="-752" startY="-168" endX="920" endY="680"/>
+              <bendpoint startX="-752" startY="-752" endX="920" endY="96"/>
+              <bendpoint startX="-1664" startY="-752" endX="8" endY="96"/>
+              <bendpoint startX="-1664" startY="-808" endX="8" endY="40"/>
+            </sourceConnection>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="v22-n_cns" targetConnections="v22-r127" archimateElement="n_cns" type="1">
+            <bounds x="432" y="32" width="176" height="64"/>
+            <sourceConnection xsi:type="archimate:Connection" id="v22-r124" source="v22-n_cns" target="v22-ap_atm" archimateRelationship="r124">
+              <bendpoint startX="-104" endX="312"/>
+              <bendpoint startX="-104" startY="48" endX="312" endY="48"/>
+              <bendpoint startX="-312" startY="48" endX="104" endY="48"/>
+              <bendpoint startX="-312" endX="104"/>
+            </sourceConnection>
+          </child>
+        </child>
+      </element>
+    </folder>
+  </folder>
+  <purpose>Modelo derivado do documento de enquadramento do projeto MARIA (IST–NAV). Quatro diagramas: por viewpoint, um com relações entre agrupamentos e outro com todas as relações entre elementos. Propriedades: Estado (existente, previsto, a confirmar, proposta, hipótese do projeto) e Fonte (referências [n] e notas [Nn] do documento).</purpose>
+</archimate:model>
