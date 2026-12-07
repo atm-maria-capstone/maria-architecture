@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html class="frame" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<title>Diogo Pinto | Atribuições no catálogo MARIA v0.1</title>
+
+	<!-- JQUERY -->
+	<script type="text/javascript" src="../../lib/jquery/jquery.min.js"></script>
+	<!-- BOOTSTRAP -->
+	<link type="text/css" rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.yeti.css">
+	<script type="text/javascript" src="../../lib/bootstrap/js/bootstrap-3.4.1.min.js"></script>
+	<!-- REPORT SPECIFIC -->
+	<link type="text/css" rel="stylesheet" href="../../css/model.css">
+	<link type="text/css" rel="stylesheet" href="../../css/i18n.css">
+	<script type="text/javascript" src="../../js/frame.js"></script>
+	<script type="text/javascript" src="../../js/imageMapResizer.min.js"></script>
+</head>
+
+<body>
+	<div class="panel panel-default root-panel">
+
+		<div class="panel-heading root-panel-heading">
+            <!-- Name -->
+               <b>Diogo Pinto | Atribui&#231;&#245;es no cat&#225;logo MARIA v0.1</b>
+
+            <!-- If a View with Viewpoint -->
+		</div>
+
+		<div class="panel-body root-panel-body">
+		    <!-- If this is a digram model (has children and no bounds) show the image -->
+
+			<div role="tabpanel">
+				<!-- Nav tabs -->
+				<ul class="nav nav-tabs" role="tablist">
+                    <!-- Purpose / Documentation / Content -->
+                       <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-purpose"></a></li>
+
+                    <!-- Properties -->
+                    <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
+
+                    <!-- Analysis -->
+
+						<li role="presentation"><a href="#query" aria-controls="query" role="tab" data-toggle="tab" class="i18n-query"></a></li>
+				</ul>
+
+				<!-- Tab panes -->
+				<div class="tab-content">
+					<div role="tabpanel" class="tab-pane active" id="documentation">
+						<div class="documentation" style="white-space:pre-wrap"></div>
+                        <div class="convertlinks documentation" style="white-space:pre-wrap"></div>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="properties">
+						<table class="table table-striped table-hover table-condensed">
+							<thead>
+								<tr>
+									<th class="i18n-key"></th>
+									<th class="i18n-value"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="analysis">
+						<table class="table table-striped table-hover table-condensed" id="used-in-views">
+							<thead>
+								<tr><th colspan="2" class="i18n-used-in-views" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-viewpoint"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+						<table class="table table-striped table-hover table-condensed" id="model-relations">
+							<thead>
+								<tr><th colspan="4" class="i18n-model-relations" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-type"></th>
+									<th class="i18n-source"></th>
+									<th class="i18n-target"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+						<div role="tabpanel" class="tab-pane" id="query">
+						<br>
+						<style>
+						#myprompt {
+						    width: 80%;
+						    font-family: Consolas,Monaco, monospace;
+						}
+						</style>
+
+						<div id='myconsole'></div>
+
+						<p>
+							<tt><span id="useid">alasql</span> &gt;</tt> <input id='myprompt' autofocus/> 
+						</p>
+
+						<script src='../../lib/alasql/alasql.min.js'></script>
+
+						<script>
+							function decodeURL(s) {
+								return decodeURIComponent(s.replace(/\+/g, "%20"));
+							}
+
+							var first = decodeURI(location.search.substr(1));
+						 	alasql.options.logtarget = 'myconsole';
+							alasql.prompt('myprompt','useid');
+							alasql.prompt('myprompt','useid', first);
+
+							var dataElements = [ ];	  
+						  	var dataProperties = [ ];
+						 	var dataRelationships = [ ];
+						 	var dataViews = [ ];
+						 	var dataViewsContent = [ ];
+						 	var dataFolders = [ ];
+						 	var dataFoldersContent = [ ];
+
+							dataFolders.push({id:"resumo-diogo", type:"ArchimateModel", name:decodeURL("Diogo+Pinto+%7C+Atribui%C3%A7%C3%B5es+no+cat%C3%A1logo+MARIA+v0.1"), documentation:decodeURL("")});
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-0", contenttype:"Folder"});
+								dataFolders.push({id:"res-0", type:"Folder", name:decodeURL("Strategy"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-1", contenttype:"Folder"});
+								dataFolders.push({id:"res-1", type:"Folder", name:decodeURL("Business"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-2", contenttype:"Folder"});
+								dataFolders.push({id:"res-2", type:"Folder", name:decodeURL("Application"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-3", contenttype:"Folder"});
+								dataFolders.push({id:"res-3", type:"Folder", name:decodeURL("Technology+%26+Physical"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-4", contenttype:"Folder"});
+								dataFolders.push({id:"res-4", type:"Folder", name:decodeURL("Motivation"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"res-4", contentid:"res-13", contenttype:"Folder"});
+									dataFolders.push({id:"res-13", type:"Folder", name:decodeURL("Principal"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-18", contenttype:"Requirement"});
+											dataElements.push({id:"res-18", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-03"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+selecionar+um+elemento+no+modelo+e+ver+de+imediato+destacados+os+elementos+afetados%2C+distinguindo+os+diretos+dos+indiretos%2C+para+explorar+a+propaga%C3%A7%C3%A3o+de+uma+altera%C3%A7%C3%A3o+sem+ter+de+formular+uma+consulta.")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("selecionar+um+elemento+no+modelo+e+ver+de+imediato+destacados+os+elementos+afetados%2C+distinguindo+os+diretos+dos+indiretos")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("explorar+a+propaga%C3%A7%C3%A3o+de+uma+altera%C3%A7%C3%A3o+sem+ter+de+formular+uma+consulta")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02")});
+														dataProperties.push({conceptid:"res-18", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-21", contenttype:"Requirement"});
+											dataElements.push({id:"res-21", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-05"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+comparar+o+modelo+antes+e+depois+de+uma+altera%C3%A7%C3%A3o+%28elementos+acrescentados%2C+retirados+e+modificados%29%2C+para+rever+com+clareza+o+que+a+altera%C3%A7%C3%A3o+muda+no+modelo.")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("comparar+o+modelo+antes+e+depois+de+uma+altera%C3%A7%C3%A3o+%28elementos+acrescentados%2C+retirados+e+modificados%29")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("rever+com+clareza+o+que+a+altera%C3%A7%C3%A3o+muda+no+modelo")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-01%3B+US-41")});
+														dataProperties.push({conceptid:"res-21", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-24", contenttype:"Requirement"});
+											dataElements.push({id:"res-24", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-04"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+ver+o+resultado+de+uma+an%C3%A1lise+de+impacto+agregado+por+sistema%2C+subsistema+e+servi%C3%A7o%2C+e+n%C3%A3o+s%C3%B3+por+fun%C3%A7%C3%A3o%2C+para+reconhecer+o+alcance+da+altera%C3%A7%C3%A3o+nos+termos+em+que+a+organiza%C3%A7%C3%A3o+a+gere.")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("ver+o+resultado+de+uma+an%C3%A1lise+de+impacto+agregado+por+sistema%2C+subsistema+e+servi%C3%A7o%2C+e+n%C3%A3o+s%C3%B3+por+fun%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("reconhecer+o+alcance+da+altera%C3%A7%C3%A3o+nos+termos+em+que+a+organiza%C3%A7%C3%A3o+a+gere")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02%3B+US-45")});
+														dataProperties.push({conceptid:"res-24", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-30", contenttype:"Requirement"});
+											dataElements.push({id:"res-30", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-08"), documentation:decodeURL("Como+gestor%2C+quero+consultar+uma+vista+simplificada+de+uma+fun%C3%A7%C3%A3o+ou+de+um+ramo%2C+com+poucos+n%C3%ADveis+e+nomes+em+linguagem+corrente%2C+e+aprofundar+s%C3%B3+quando+precisar%2C+para+perceber+o+que+a+fun%C3%A7%C3%A3o+faz+e+com+quem+se+relaciona+sem+conhecer+a+nota%C3%A7%C3%A3o+SADT.")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("gestor")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("consultar+uma+vista+simplificada+de+uma+fun%C3%A7%C3%A3o+ou+de+um+ramo%2C+com+poucos+n%C3%ADveis+e+nomes+em+linguagem+corrente%2C+e+aprofundar+s%C3%B3+quando+precisar")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("perceber+o+que+a+fun%C3%A7%C3%A3o+faz+e+com+quem+se+relaciona+sem+conhecer+a+nota%C3%A7%C3%A3o+SADT")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-30", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-33", contenttype:"Requirement"});
+											dataElements.push({id:"res-33", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-11"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+partilhar+com+outra+equipa+uma+vista+do+modelo+%28mesma+sele%C3%A7%C3%A3o%2C+n%C3%ADvel%2C+filtros+e+vers%C3%A3o%29+atrav%C3%A9s+de+uma+liga%C3%A7%C3%A3o+est%C3%A1vel%2C+para+discutir+a+mesma+altera%C3%A7%C3%A3o+sobre+os+mesmos+elementos%2C+como+refer%C3%AAncia+comum.")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("partilhar+com+outra+equipa+uma+vista+do+modelo+%28mesma+sele%C3%A7%C3%A3o%2C+n%C3%ADvel%2C+filtros+e+vers%C3%A3o%29+atrav%C3%A9s+de+uma+liga%C3%A7%C3%A3o+est%C3%A1vel")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("discutir+a+mesma+altera%C3%A7%C3%A3o+sobre+os+mesmos+elementos%2C+como+refer%C3%AAncia+comum")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-37")});
+														dataProperties.push({conceptid:"res-33", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-36", contenttype:"Requirement"});
+											dataElements.push({id:"res-36", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-13"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+usar+o+MARIA+sem+forma%C3%A7%C3%A3o+espec%C3%ADfica+em+SADT+ou+FMM%2C+para+que+todos+os+intervenientes+no+processo+de+gest%C3%A3o+de+altera%C3%A7%C3%B5es+possam+participar+na+an%C3%A1lise.")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("usar+o+MARIA+sem+forma%C3%A7%C3%A3o+espec%C3%ADfica+em+SADT+ou+FMM")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("que+todos+os+intervenientes+no+processo+de+gest%C3%A3o+de+altera%C3%A7%C3%B5es+possam+participar+na+an%C3%A1lise")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Natureza"), propvalue:decodeURL("Qualidade")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-08%3B+US-10%3B+US-12")});
+														dataProperties.push({conceptid:"res-36", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-39", contenttype:"Requirement"});
+											dataElements.push({id:"res-39", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-16"), documentation:decodeURL("Como+colaborador+da+NAV%2C+quero+percorrer+o+MARIA+a+partir+de+um+servi%C3%A7o+ou+de+uma+unidade+at%C3%A9+%C3%A0s+fun%C3%A7%C3%B5es%2C+flows%2C+pap%C3%A9is+e+equipamentos+envolvidos%2C+com+as+defini%C3%A7%C3%B5es+ao+lado%2C+para+compreender+o+neg%C3%B3cio+da+NAV+e+a+forma+de+trabalhar.")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("colaborador+da+NAV")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("percorrer+o+MARIA+a+partir+de+um+servi%C3%A7o+ou+de+uma+unidade+at%C3%A9+%C3%A0s+fun%C3%A7%C3%B5es%2C+flows%2C+pap%C3%A9is+e+equipamentos+envolvidos%2C+com+as+defini%C3%A7%C3%B5es+ao+lado")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("compreender+o+neg%C3%B3cio+da+NAV+e+a+forma+de+trabalhar")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-45")});
+														dataProperties.push({conceptid:"res-39", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-42", contenttype:"Requirement"});
+											dataElements.push({id:"res-42", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-09"), documentation:decodeURL("Como+engenheiro+de+sistemas%2C+quero+descer+na+mesma+vista+at%C3%A9+%C3%A0s+fun%C3%A7%C3%B5es+folha+e+aos+flow+edges%2C+vendo+para+cada+liga%C3%A7%C3%A3o+a+origem%2C+o+destino%2C+o+tipo+%28Input%2C+Control%2C+Enabler%29+e+o+flow+a+que+pertence%2C+para+chegar+a+uma+conclus%C3%A3o+detalhada+sobre+cada+liga%C3%A7%C3%A3o.")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("engenheiro+de+sistemas")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("descer+na+mesma+vista+at%C3%A9+%C3%A0s+fun%C3%A7%C3%B5es+folha+e+aos+flow+edges%2C+vendo+para+cada+liga%C3%A7%C3%A3o+a+origem%2C+o+destino%2C+o+tipo+%28Input%2C+Control%2C+Enabler%29+e+o+flow+a+que+pertence")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("chegar+a+uma+conclus%C3%A3o+detalhada+sobre+cada+liga%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-43")});
+														dataProperties.push({conceptid:"res-42", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-45", contenttype:"Requirement"});
+											dataElements.push({id:"res-45", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-12"), documentation:decodeURL("Como+colaborador+da+NAV%2C+quero+pesquisar+e+navegar+o+MARIA+de+forma+interativa%2C+por+nome%2C+c%C3%B3digo%2C+equipamento+ou+papel%2C+para+encontrar+depressa+o+que+procuro+sem+conhecer+a+estrutura+do+modelo.")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("colaborador+da+NAV")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("pesquisar+e+navegar+o+MARIA+de+forma+interativa%2C+por+nome%2C+c%C3%B3digo%2C+equipamento+ou+papel")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("encontrar+depressa+o+que+procuro+sem+conhecer+a+estrutura+do+modelo")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-45", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-48", contenttype:"Requirement"});
+											dataElements.push({id:"res-48", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-15"), documentation:decodeURL("Como+gestor%2C+quero+filtrar+qualquer+vista+por+servi%C3%A7o+e+por+subsistema%2C+para+ver+apenas+a+parte+do+modelo+relevante+para+a+minha+%C3%A1rea.")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("gestor")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("filtrar+qualquer+vista+por+servi%C3%A7o+e+por+subsistema")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("ver+apenas+a+parte+do+modelo+relevante+para+a+minha+%C3%A1rea")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-45")});
+														dataProperties.push({conceptid:"res-48", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-51", contenttype:"Requirement"});
+											dataElements.push({id:"res-51", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-17"), documentation:decodeURL("Como+respons%C3%A1vel+de+unidade+operacional%2C+quero+obter+o+modelo+da+minha+unidade+%28fun%C3%A7%C3%B5es+herdadas%2C+filtradas%2C+especializadas+e+acrescentadas%29%2C+com+a+origem+de+cada+elemento%2C+para+analisar+falhas+e+altera%C3%A7%C3%B5es+com+o+modelo+da+unidade.")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("respons%C3%A1vel+de+unidade+operacional")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("obter+o+modelo+da+minha+unidade+%28fun%C3%A7%C3%B5es+herdadas%2C+filtradas%2C+especializadas+e+acrescentadas%29%2C+com+a+origem+de+cada+elemento")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("analisar+falhas+e+altera%C3%A7%C3%B5es+com+o+modelo+da+unidade")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-51", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-57", contenttype:"Requirement"});
+											dataElements.push({id:"res-57", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-21"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+comparar+lado+a+lado+os+resultados+de+duas+ou+mais+simula%C3%A7%C3%B5es+%28por+exemplo%2C+com+e+sem+um+equipamento+redundante%29%2C+para+explorar+alternativas+%C2%ABwhat-if%C2%BB+e+perceber+as+consequ%C3%AAncias+de+cada+uma.")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("comparar+lado+a+lado+os+resultados+de+duas+ou+mais+simula%C3%A7%C3%B5es+%28por+exemplo%2C+com+e+sem+um+equipamento+redundante%29")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("explorar+alternativas+%C2%ABwhat-if%C2%BB+e+perceber+as+consequ%C3%AAncias+de+cada+uma")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-20")});
+														dataProperties.push({conceptid:"res-57", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-60", contenttype:"Requirement"});
+											dataElements.push({id:"res-60", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-22"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+aceder+%C3%A0s+an%C3%A1lises+de+impacto+e+%C3%A0s+simula%C3%A7%C3%B5es+numa+interface+pensada+para+o+trabalho+de+avalia%C3%A7%C3%A3o+de+seguran%C3%A7a%2C+para+n%C3%A3o+ter+de+reconstruir+a+an%C3%A1lise+noutras+ferramentas.")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("aceder+%C3%A0s+an%C3%A1lises+de+impacto+e+%C3%A0s+simula%C3%A7%C3%B5es+numa+interface+pensada+para+o+trabalho+de+avalia%C3%A7%C3%A3o+de+seguran%C3%A7a")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("n%C3%A3o+ter+de+reconstruir+a+an%C3%A1lise+noutras+ferramentas")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02%3B+US-20")});
+														dataProperties.push({conceptid:"res-60", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-66", contenttype:"Requirement"});
+											dataElements.push({id:"res-66", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-28"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+um+cat%C3%A1logo+de+m%C3%A9tricas+de+resili%C3%AAncia+e+seguran%C3%A7a+calculadas+sobre+o+modelo+%28por+exemplo%2C+fun%C3%A7%C3%B5es+sem+enabler+alternativo+ou+dependentes+de+um+%C3%BAnico+flow%29%2C+cada+uma+com+significado+acordado%2C+para+avaliar+a+resili%C3%AAncia+e+a+seguran%C3%A7a+e+acompanhar+o+efeito+das+melhorias.")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("um+cat%C3%A1logo+de+m%C3%A9tricas+de+resili%C3%AAncia+e+seguran%C3%A7a+calculadas+sobre+o+modelo+%28por+exemplo%2C+fun%C3%A7%C3%B5es+sem+enabler+alternativo+ou+dependentes+de+um+%C3%BAnico+flow%29%2C+cada+uma+com+significado+acordado")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("avaliar+a+resili%C3%AAncia+e+a+seguran%C3%A7a+e+acompanhar+o+efeito+das+melhorias")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-27")});
+														dataProperties.push({conceptid:"res-66", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-69", contenttype:"Requirement"});
+											dataElements.push({id:"res-69", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-30"), documentation:decodeURL("Como+gest%C3%A3o+de+topo%2C+quero+um+painel+de+indicadores+sobre+o+modelo+e+o+que+ele+mostra+%28cobertura%2C+pend%C3%AAncias%2C+altera%C3%A7%C3%B5es+em+an%C3%A1lise%2C+m%C3%A9tricas+de+resili%C3%AAncia%29%2C+para+supervisionar+o+risco+e+as+altera%C3%A7%C3%B5es+com+uma+base+objetiva.")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("gest%C3%A3o+de+topo")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("um+painel+de+indicadores+sobre+o+modelo+e+o+que+ele+mostra+%28cobertura%2C+pend%C3%AAncias%2C+altera%C3%A7%C3%B5es+em+an%C3%A1lise%2C+m%C3%A9tricas+de+resili%C3%AAncia%29")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("supervisionar+o+risco+e+as+altera%C3%A7%C3%B5es+com+uma+base+objetiva")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-28%3B+US-34%3B+US-35")});
+														dataProperties.push({conceptid:"res-69", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-75", contenttype:"Requirement"});
+											dataElements.push({id:"res-75", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-33"), documentation:decodeURL("Como+especialista+operacional%2C+quero+rever+uma+extens%C3%A3o+proposta+%28por+exemplo%2C+novas+subfun%C3%A7%C3%B5es+da+F-10.7%29+no+seu+contexto%2C+vendo+o+que+muda+face+ao+modelo+validado%2C+para+validar+a+extens%C3%A3o+com+rapidez+e+confian%C3%A7a.")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E5+%C2%B7+Cobertura+e+evolu%C3%A7%C3%A3o+do+modelo")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("especialista+operacional")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("rever+uma+extens%C3%A3o+proposta+%28por+exemplo%2C+novas+subfun%C3%A7%C3%B5es+da+F-10.7%29+no+seu+contexto%2C+vendo+o+que+muda+face+ao+modelo+validado")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("validar+a+extens%C3%A3o+com+rapidez+e+confian%C3%A7a")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-05%3B+US-32")});
+														dataProperties.push({conceptid:"res-75", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-13", contentid:"res-81", contenttype:"Requirement"});
+											dataElements.push({id:"res-81", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-40"), documentation:decodeURL("Como+especialista+operacional%2C+quero+comentar+e+propor+corre%C3%A7%C3%B5es+diretamente+sobre+um+elemento+do+modelo+e+acompanhar+a+resposta%2C+para+que+a+revis%C3%A3o+e+a+valida%C3%A7%C3%A3o+deixem+de+depender+de+coment%C3%A1rios+recolhidos+em+ficheiro.")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E6+%C2%B7+Manuten%C3%A7%C3%A3o%2C+vers%C3%B5es+e+rastreabilidade")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("especialista+operacional")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("comentar+e+propor+corre%C3%A7%C3%B5es+diretamente+sobre+um+elemento+do+modelo+e+acompanhar+a+resposta")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("que+a+revis%C3%A3o+e+a+valida%C3%A7%C3%A3o+deixem+de+depender+de+coment%C3%A1rios+recolhidos+em+ficheiro")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Principal")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-38")});
+														dataProperties.push({conceptid:"res-81", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+
+									dataFoldersContent.push({folderid:"res-4", contentid:"res-85", contenttype:"Folder"});
+									dataFolders.push({id:"res-85", type:"Folder", name:decodeURL("Contributo"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-90", contenttype:"Requirement"});
+											dataElements.push({id:"res-90", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-01"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+descrever+uma+altera%C3%A7%C3%A3o+proposta+diretamente+sobre+os+elementos+do+modelo+%28fun%C3%A7%C3%B5es%2C+flows%2C+equipamentos+ou+pap%C3%A9is+acrescentados%2C+retirados+ou+modificados%29%2C+antes+de+ela+ser+implementada%2C+para+que+a+an%C3%A1lise+de+impacto+parta+de+uma+descri%C3%A7%C3%A3o+clara+e+sem+ambiguidade.")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("descrever+uma+altera%C3%A7%C3%A3o+proposta+diretamente+sobre+os+elementos+do+modelo+%28fun%C3%A7%C3%B5es%2C+flows%2C+equipamentos+ou+pap%C3%A9is+acrescentados%2C+retirados+ou+modificados%29%2C+antes+de+ela+ser+implementada")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("que+a+an%C3%A1lise+de+impacto+parta+de+uma+descri%C3%A7%C3%A3o+clara+e+sem+ambiguidade")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-90", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-93", contenttype:"Requirement"});
+											dataElements.push({id:"res-93", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-07"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+ver+tamb%C3%A9m+os+impactos+que+saem+do+sistema+funcional+para+entidades+externas+%28as+representadas+em+F-0+Exterior%3A+aeronaves%2C+outros+prestadores%2C+aer%C3%B3dromos%2C+autoridades%29%2C+para+perceber+as+consequ%C3%AAncias+de+uma+altera%C3%A7%C3%A3o+fora+da+NAV.")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("ver+tamb%C3%A9m+os+impactos+que+saem+do+sistema+funcional+para+entidades+externas+%28as+representadas+em+F-0+Exterior%3A+aeronaves%2C+outros+prestadores%2C+aer%C3%B3dromos%2C+autoridades%29")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("perceber+as+consequ%C3%AAncias+de+uma+altera%C3%A7%C3%A3o+fora+da+NAV")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02")});
+														dataProperties.push({conceptid:"res-93", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-96", contenttype:"Requirement"});
+											dataElements.push({id:"res-96", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-02"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+obter%2C+para+uma+altera%C3%A7%C3%A3o+proposta%2C+a+lista+das+fun%C3%A7%C3%B5es%2C+flows+e+interfaces+internas+que+ela+pode+afetar%2C+com+o+caminho+que+liga+cada+elemento+%C3%A0+altera%C3%A7%C3%A3o%2C+para+perceber+o+que+ser%C3%A1+afetado+antes+de+implementar+a+altera%C3%A7%C3%A3o+e+avaliar+se+ela+%C3%A9+vi%C3%A1vel.")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("obter%2C+para+uma+altera%C3%A7%C3%A3o+proposta%2C+a+lista+das+fun%C3%A7%C3%B5es%2C+flows+e+interfaces+internas+que+ela+pode+afetar%2C+com+o+caminho+que+liga+cada+elemento+%C3%A0+altera%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("perceber+o+que+ser%C3%A1+afetado+antes+de+implementar+a+altera%C3%A7%C3%A3o+e+avaliar+se+ela+%C3%A9+vi%C3%A1vel")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-01")});
+														dataProperties.push({conceptid:"res-96", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-102", contenttype:"Requirement"});
+											dataElements.push({id:"res-102", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-10"), documentation:decodeURL("Como+colaborador+da+NAV%2C+quero+encontrar+sempre+os+mesmos+termos+para+fun%C3%A7%C3%B5es+e+flows%2C+com+defini%C3%A7%C3%A3o%2C+e+um+dicion%C3%A1rio+que+relacione+a+terminologia+t%C3%A9cnica+com+a+de+gest%C3%A3o%2C+para+que+perfis+diferentes+interpretem+da+mesma+forma+o+que+consultam+e+falem+uma+linguagem+comum.")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("colaborador+da+NAV")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("encontrar+sempre+os+mesmos+termos+para+fun%C3%A7%C3%B5es+e+flows%2C+com+defini%C3%A7%C3%A3o%2C+e+um+dicion%C3%A1rio+que+relacione+a+terminologia+t%C3%A9cnica+com+a+de+gest%C3%A3o")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("que+perfis+diferentes+interpretem+da+mesma+forma+o+que+consultam+e+falem+uma+linguagem+comum")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Natureza"), propvalue:decodeURL("Conte%C3%BAdo+do+modelo")});
+														dataProperties.push({conceptid:"res-102", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-105", contenttype:"Requirement"});
+											dataElements.push({id:"res-105", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-18"), documentation:decodeURL("Como+gestor%2C+quero+obter%2C+com+apoio+de+GenAI%2C+um+resumo+em+linguagem+natural+de+uma+fun%C3%A7%C3%A3o%2C+da+sua+vizinhan%C3%A7a+ou+do+impacto+de+uma+altera%C3%A7%C3%A3o%2C+com+indica%C3%A7%C3%A3o+dos+elementos+do+modelo+em+que+se+baseia%2C+para+perceber+depressa+o+essencial+sem+perder+a+liga%C3%A7%C3%A3o+ao+modelo.")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("gestor")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("obter%2C+com+apoio+de+GenAI%2C+um+resumo+em+linguagem+natural+de+uma+fun%C3%A7%C3%A3o%2C+da+sua+vizinhan%C3%A7a+ou+do+impacto+de+uma+altera%C3%A7%C3%A3o%2C+com+indica%C3%A7%C3%A3o+dos+elementos+do+modelo+em+que+se+baseia")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("perceber+depressa+o+essencial+sem+perder+a+liga%C3%A7%C3%A3o+ao+modelo")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02")});
+														dataProperties.push({conceptid:"res-105", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-108", contenttype:"Requirement"});
+											dataElements.push({id:"res-108", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-14"), documentation:decodeURL("Como+engenheiro+de+sistemas%2C+quero+uma+vista+centrada+num+equipamento+ou+num+papel%2C+com+as+fun%C3%A7%C3%B5es+que+dele+dependem%2C+o+tipo+de+depend%C3%AAncia+%28%C3%BAnica%2C+alternativa%2C+conjunta%29+e+o+contexto+em+que+atua%2C+para+avaliar+a+parte+t%C3%A9cnica+de+uma+altera%C3%A7%C3%A3o+ou+de+uma+falha.")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("engenheiro+de+sistemas")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("uma+vista+centrada+num+equipamento+ou+num+papel%2C+com+as+fun%C3%A7%C3%B5es+que+dele+dependem%2C+o+tipo+de+depend%C3%AAncia+%28%C3%BAnica%2C+alternativa%2C+conjunta%29+e+o+contexto+em+que+atua")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("avaliar+a+parte+t%C3%A9cnica+de+uma+altera%C3%A7%C3%A3o+ou+de+uma+falha")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-108", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-114", contenttype:"Requirement"});
+											dataElements.push({id:"res-114", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-19"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+definir+um+cen%C3%A1rio+sobre+o+modelo+funcional%3A+a+situa%C3%A7%C3%A3o+concreta+%28unidade%2C+setores+abertos%2C+enablers+em+servi%C3%A7o+e+respetivas+quantidades%2C+condi%C3%A7%C3%B5es%29%2C+para+estudar+o+sistema+nas+condi%C3%A7%C3%B5es+em+que+uma+falha+ou+altera%C3%A7%C3%A3o+acontece%2C+sem+alterar+o+modelo.")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("definir+um+cen%C3%A1rio+sobre+o+modelo+funcional%3A+a+situa%C3%A7%C3%A3o+concreta+%28unidade%2C+setores+abertos%2C+enablers+em+servi%C3%A7o+e+respetivas+quantidades%2C+condi%C3%A7%C3%B5es%29")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("estudar+o+sistema+nas+condi%C3%A7%C3%B5es+em+que+uma+falha+ou+altera%C3%A7%C3%A3o+acontece%2C+sem+alterar+o+modelo")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-114", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-117", contenttype:"Requirement"});
+											dataElements.push({id:"res-117", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-23"), documentation:decodeURL("Como+engenheiro+de+manuten%C3%A7%C3%A3o%2C+quero+registar+e+consultar+a+linha+de+vida+dos+equipamentos+e+sistemas+%28manuten%C3%A7%C3%B5es%2C+avarias%2C+entradas+e+sa%C3%ADdas+de+servi%C3%A7o%2C+planeadas+e+verificadas%29%2C+ligada+%C3%A0s+fun%C3%A7%C3%B5es+que+habilitam%2C+para+conhecer+o+estado+do+sistema+funcional+numa+data+e+alimentar+an%C3%A1lises+de+disponibilidade+e+de+impacto.")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("engenheiro+de+manuten%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("registar+e+consultar+a+linha+de+vida+dos+equipamentos+e+sistemas+%28manuten%C3%A7%C3%B5es%2C+avarias%2C+entradas+e+sa%C3%ADdas+de+servi%C3%A7o%2C+planeadas+e+verificadas%29%2C+ligada+%C3%A0s+fun%C3%A7%C3%B5es+que+habilitam")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("conhecer+o+estado+do+sistema+funcional+numa+data+e+alimentar+an%C3%A1lises+de+disponibilidade+e+de+impacto")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Origem"), propvalue:decodeURL("Hip%C3%B3tese+IST")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-117", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-120", contenttype:"Requirement"});
+											dataElements.push({id:"res-120", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-20"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+simular+a+falha+ou+a+degrada%C3%A7%C3%A3o+de+um+equipamento%2C+flow+ou+fun%C3%A7%C3%A3o+num+cen%C3%A1rio+e+ver+como+os+efeitos+se+propagam+pelo+modelo%2C+para+avaliar+as+consequ%C3%AAncias+da+falha+e+apoiar+a+avalia%C3%A7%C3%A3o+de+seguran%C3%A7a.")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("simular+a+falha+ou+a+degrada%C3%A7%C3%A3o+de+um+equipamento%2C+flow+ou+fun%C3%A7%C3%A3o+num+cen%C3%A1rio+e+ver+como+os+efeitos+se+propagam+pelo+modelo")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("avaliar+as+consequ%C3%AAncias+da+falha+e+apoiar+a+avalia%C3%A7%C3%A3o+de+seguran%C3%A7a")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-19%3B+US-24")});
+														dataProperties.push({conceptid:"res-120", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-126", contenttype:"Requirement"});
+											dataElements.push({id:"res-126", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-25"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+classificar+cada+input%2C+control+e+enabler+de+uma+fun%C3%A7%C3%A3o+pelo+efeito+que+a+sua+perda+tem+%28impede%2C+degrada%2C+sem+efeito%29%2C+para+distinguir+os+componentes+que+condicionam+de+facto+a+fun%C3%A7%C3%A3o+daqueles+cuja+altera%C3%A7%C3%A3o+n%C3%A3o+tem+impacto+relevante.")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("classificar+cada+input%2C+control+e+enabler+de+uma+fun%C3%A7%C3%A3o+pelo+efeito+que+a+sua+perda+tem+%28impede%2C+degrada%2C+sem+efeito%29")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("distinguir+os+componentes+que+condicionam+de+facto+a+fun%C3%A7%C3%A3o+daqueles+cuja+altera%C3%A7%C3%A3o+n%C3%A3o+tem+impacto+relevante")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Natureza"), propvalue:decodeURL("Conte%C3%BAdo+do+modelo")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-24")});
+														dataProperties.push({conceptid:"res-126", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-129", contenttype:"Requirement"});
+											dataElements.push({id:"res-129", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-27"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+aplicar+algoritmos+de+grafos+ao+modelo+%28caminhos%2C+pontos+%C3%BAnicos+de+falha%2C+cortes+m%C3%ADnimos%2C+centralidade%29%2C+para+identificar+depend%C3%AAncias+cr%C3%ADticas+que+apoiem+a+an%C3%A1lise+de+risco.")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("aplicar+algoritmos+de+grafos+ao+modelo+%28caminhos%2C+pontos+%C3%BAnicos+de+falha%2C+cortes+m%C3%ADnimos%2C+centralidade%29")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("identificar+depend%C3%AAncias+cr%C3%ADticas+que+apoiem+a+an%C3%A1lise+de+risco")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-129", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-132", contenttype:"Requirement"});
+											dataElements.push({id:"res-132", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-26"), documentation:decodeURL("Como+interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es%2C+quero+que+a+an%C3%A1lise+de+impacto+use+a+l%C3%B3gica+dos+flows+e+as+redund%C3%A2ncias%2C+e+n%C3%A3o+s%C3%B3+a+conectividade%2C+para+identificar+os+elementos+que+seriam+de+facto+afetados%2C+e+n%C3%A3o+todos+os+que+est%C3%A3o+ligados.")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("interveniente+na+gest%C3%A3o+de+altera%C3%A7%C3%B5es")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("que+a+an%C3%A1lise+de+impacto+use+a+l%C3%B3gica+dos+flows+e+as+redund%C3%A2ncias%2C+e+n%C3%A3o+s%C3%B3+a+conectividade")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("identificar+os+elementos+que+seriam+de+facto+afetados%2C+e+n%C3%A3o+todos+os+que+est%C3%A3o+ligados")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-02%3B+US-24")});
+														dataProperties.push({conceptid:"res-132", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-138", contenttype:"Requirement"});
+											dataElements.push({id:"res-138", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-35"), documentation:decodeURL("Como+modelador+do+MARIA%2C+quero+ver+o+que+est%C3%A1+provis%C3%B3rio+ou+incompleto+no+modelo+%28flow+edges+entre+fun%C3%A7%C3%B5es+que+n%C3%A3o+s%C3%A3o+folhas%2C+defini%C3%A7%C3%B5es+%C2%ABTBD%C2%BB%2C+fun%C3%A7%C3%B5es+sem+enabler+ou+sem+control%29%2C+para+priorizar+o+trabalho+de+completar+o+modelo.")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E5+%C2%B7+Cobertura+e+evolu%C3%A7%C3%A3o+do+modelo")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("modelador+do+MARIA")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("ver+o+que+est%C3%A1+provis%C3%B3rio+ou+incompleto+no+modelo+%28flow+edges+entre+fun%C3%A7%C3%B5es+que+n%C3%A3o+s%C3%A3o+folhas%2C+defini%C3%A7%C3%B5es+%C2%ABTBD%C2%BB%2C+fun%C3%A7%C3%B5es+sem+enabler+ou+sem+control%29")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("priorizar+o+trabalho+de+completar+o+modelo")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-138", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-144", contenttype:"Requirement"});
+											dataElements.push({id:"res-144", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-37"), documentation:decodeURL("Como+avaliador+de+seguran%C3%A7a+%28AVS%29%2C+quero+saber+com+que+vers%C3%A3o+do+modelo+foi+feita+cada+an%C3%A1lise+e+consultar+o+modelo+tal+como+estava+numa+data+passada%2C+para+reproduzir+e+auditar+an%C3%A1lises+anteriores.")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E6+%C2%B7+Manuten%C3%A7%C3%A3o%2C+vers%C3%B5es+e+rastreabilidade")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("avaliador+de+seguran%C3%A7a+%28AVS%29")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("saber+com+que+vers%C3%A3o+do+modelo+foi+feita+cada+an%C3%A1lise+e+consultar+o+modelo+tal+como+estava+numa+data+passada")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("reproduzir+e+auditar+an%C3%A1lises+anteriores")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-144", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-147", contenttype:"Requirement"});
+											dataElements.push({id:"res-147", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-39"), documentation:decodeURL("Como+modelador+do+MARIA%2C+quero+consultar+o+hist%C3%B3rico+de+cada+elemento%3A+quem+o+alterou%2C+quando%2C+o+qu%C3%AA+e+porqu%C3%AA%2C+para+perceber+de+onde+veio+uma+altera%C3%A7%C3%A3o+e+quem+a+fez.")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E6+%C2%B7+Manuten%C3%A7%C3%A3o%2C+vers%C3%B5es+e+rastreabilidade")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("modelador+do+MARIA")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("consultar+o+hist%C3%B3rico+de+cada+elemento%3A+quem+o+alterou%2C+quando%2C+o+qu%C3%AA+e+porqu%C3%AA")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("perceber+de+onde+veio+uma+altera%C3%A7%C3%A3o+e+quem+a+fez")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-147", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-153", contenttype:"Requirement"});
+											dataElements.push({id:"res-153", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-44"), documentation:decodeURL("Como+respons%C3%A1vel+de+unidade+operacional%2C+quero+ver+os+flows+que+ligam+os+modelos+das+diferentes+unidades+%28centro+de+controlo+e+torres%29+e+o+efeito+que+um+acontecimento+numa+unidade+tem+nas+outras%2C+para+compreender+as+interdepend%C3%AAncias+entre+unidades+sem+perder+o+detalhe+de+cada+uma.")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E7+%C2%B7+Arquitetura%2C+servi%C3%A7os+e+outros+sistemas")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("respons%C3%A1vel+de+unidade+operacional")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("ver+os+flows+que+ligam+os+modelos+das+diferentes+unidades+%28centro+de+controlo+e+torres%29+e+o+efeito+que+um+acontecimento+numa+unidade+tem+nas+outras")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("compreender+as+interdepend%C3%AAncias+entre+unidades+sem+perder+o+detalhe+de+cada+uma")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Depende+de"), propvalue:decodeURL("US-17")});
+														dataProperties.push({conceptid:"res-153", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-156", contenttype:"Requirement"});
+											dataElements.push({id:"res-156", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-49"), documentation:decodeURL("Como+respons%C3%A1vel+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o%2C+quero+ligar+ativos+de+informa%C3%A7%C3%A3o+e+riscos+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o+%28Part-IS%29+aos+enablers%2C+flow+edges+e+fun%C3%A7%C3%B5es+do+MARIA%2C+para+avaliar+que+fun%C3%A7%C3%B5es+e+servi%C3%A7os+ATM+seriam+afetados+por+um+incidente+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o.")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E7+%C2%B7+Arquitetura%2C+servi%C3%A7os+e+outros+sistemas")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("respons%C3%A1vel+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("ligar+ativos+de+informa%C3%A7%C3%A3o+e+riscos+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o+%28Part-IS%29+aos+enablers%2C+flow+edges+e+fun%C3%A7%C3%B5es+do+MARIA")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("avaliar+que+fun%C3%A7%C3%B5es+e+servi%C3%A7os+ATM+seriam+afetados+por+um+incidente+de+seguran%C3%A7a+da+informa%C3%A7%C3%A3o")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Origem"), propvalue:decodeURL("Documento")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-156", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+										dataFoldersContent.push({folderid:"res-85", contentid:"res-159", contenttype:"Requirement"});
+											dataElements.push({id:"res-159", type:"Requirement", specialization:decodeURL(""), name:decodeURL("US-45"), documentation:decodeURL("Como+gestor%2C+quero+consultar%2C+para+cada+servi%C3%A7o+ou+subsistema+declarado+no+modelo%2C+o+que+recebe+e+fornece+%28inputs%2C+outputs%2C+controls%2C+enablers%29+e+as+responsabilidades+associadas%2C+para+saber+o+que+cada+servi%C3%A7o+recebe+e+fornece%2C+e+quem+responde+por+ele.")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("%C3%89pico"), propvalue:decodeURL("E7+%C2%B7+Arquitetura%2C+servi%C3%A7os+e+outros+sistemas")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Como%E2%80%A6+%28papel%29"), propvalue:decodeURL("gestor")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Quero%E2%80%A6"), propvalue:decodeURL("consultar%2C+para+cada+servi%C3%A7o+ou+subsistema+declarado+no+modelo%2C+o+que+recebe+e+fornece+%28inputs%2C+outputs%2C+controls%2C+enablers%29+e+as+responsabilidades+associadas")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Para%E2%80%A6"), propvalue:decodeURL("saber+o+que+cada+servi%C3%A7o+recebe+e+fornece%2C+e+quem+responde+por+ele")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Diogo+%C2%B7+Visualiza%C3%A7%C3%A3o"), propvalue:decodeURL("Contributo")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Origem"), propvalue:decodeURL("Sess%C3%A3o+%2B+documento")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Natureza"), propvalue:decodeURL("Funcionalidade")});
+														dataProperties.push({conceptid:"res-159", propkey:decodeURL("Estado"), propvalue:decodeURL("Proposta+IST")});
+
+
+
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-5", contenttype:"Folder"});
+								dataFolders.push({id:"res-5", type:"Folder", name:decodeURL("Implementation+%26+Migration"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-6", contenttype:"Folder"});
+								dataFolders.push({id:"res-6", type:"Folder", name:decodeURL("Other"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-7", contenttype:"Folder"});
+								dataFolders.push({id:"res-7", type:"Folder", name:decodeURL("Relations"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"resumo-diogo", contentid:"res-8", contenttype:"Folder"});
+								dataFolders.push({id:"res-8", type:"Folder", name:decodeURL("Views"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"res-8", contentid:"res-12", contenttype:"Folder"});
+									dataFolders.push({id:"res-12", type:"Folder", name:decodeURL("01+%7C+Principal"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-15", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-15", type:"ArchimateDiagramModel", name:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-15", contentid:"res-18", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-15", contentid:"res-21", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-15", contentid:"res-24", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-27", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-27", type:"ArchimateDiagramModel", name:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-30", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-33", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-36", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-39", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-42", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-45", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-48", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-27", contentid:"res-51", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-54", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-54", type:"ArchimateDiagramModel", name:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-54", contentid:"res-57", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-54", contentid:"res-60", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-63", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-63", type:"ArchimateDiagramModel", name:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-63", contentid:"res-66", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-63", contentid:"res-69", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-72", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-72", type:"ArchimateDiagramModel", name:decodeURL("E5+%C2%B7+Cobertura+e+evolu%C3%A7%C3%A3o+do+modelo+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-72", contentid:"res-75", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-12", contentid:"res-78", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-78", type:"ArchimateDiagramModel", name:decodeURL("E6+%C2%B7+Manuten%C3%A7%C3%A3o%2C+vers%C3%B5es+e+rastreabilidade+%7C+Principal"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-78", contentid:"res-81", contenttype:"Requirement"});
+
+
+									dataFoldersContent.push({folderid:"res-8", contentid:"res-84", contenttype:"Folder"});
+									dataFolders.push({id:"res-84", type:"Folder", name:decodeURL("02+%7C+Contributo"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-87", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-87", type:"ArchimateDiagramModel", name:decodeURL("E1+%C2%B7+An%C3%A1lise+de+impacto+de+altera%C3%A7%C3%B5es+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-87", contentid:"res-90", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-87", contentid:"res-93", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-87", contentid:"res-96", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-99", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-99", type:"ArchimateDiagramModel", name:decodeURL("E2+%C2%B7+Compreens%C3%A3o%2C+vistas+e+comunica%C3%A7%C3%A3o+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-99", contentid:"res-102", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-99", contentid:"res-105", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-99", contentid:"res-108", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-111", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-111", type:"ArchimateDiagramModel", name:decodeURL("E3+%C2%B7+Cen%C3%A1rios%2C+simula%C3%A7%C3%A3o+e+estados+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-111", contentid:"res-114", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-111", contentid:"res-117", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-111", contentid:"res-120", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-123", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-123", type:"ArchimateDiagramModel", name:decodeURL("E4+%C2%B7+L%C3%B3gica+de+flows%2C+risco+e+m%C3%A9tricas+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-123", contentid:"res-126", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-123", contentid:"res-129", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-123", contentid:"res-132", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-135", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-135", type:"ArchimateDiagramModel", name:decodeURL("E5+%C2%B7+Cobertura+e+evolu%C3%A7%C3%A3o+do+modelo+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-135", contentid:"res-138", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-141", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-141", type:"ArchimateDiagramModel", name:decodeURL("E6+%C2%B7+Manuten%C3%A7%C3%A3o%2C+vers%C3%B5es+e+rastreabilidade+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-141", contentid:"res-144", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-141", contentid:"res-147", contenttype:"Requirement"});
+
+										dataFoldersContent.push({folderid:"res-84", contentid:"res-150", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"res-150", type:"ArchimateDiagramModel", name:decodeURL("E7+%C2%B7+Arquitetura%2C+servi%C3%A7os+e+outros+sistemas+%7C+Contributo"), documentation:decodeURL("")});
+													dataViewsContent.push({viewid:"res-150", contentid:"res-153", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-150", contentid:"res-156", contenttype:"Requirement"});
+													dataViewsContent.push({viewid:"res-150", contentid:"res-159", contenttype:"Requirement"});
+
+
+
+									dataFoldersContent.push({folderid:"res-8", contentid:"res-9", contenttype:"ArchimateDiagramModel"});
+										dataViews.push({id:"res-9", type:"ArchimateDiagramModel", name:decodeURL("00+%7C+Resumo+das+atribui%C3%A7%C3%B5es"), documentation:decodeURL("")});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-15", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-27", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-54", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-63", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-72", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-78", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-87", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-99", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-111", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-123", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-135", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-141", contenttype:"ArchimateDiagramModel"});
+												dataViewsContent.push({viewid:"res-9", contentid:"res-150", contenttype:"ArchimateDiagramModel"});
+
+
+
+
+
+						    alasql('CREATE TABLE Elements');
+						    alasql('CREATE TABLE Properties');
+						    alasql('CREATE TABLE Relationships');
+						    alasql('CREATE TABLE Views');
+						    alasql('CREATE TABLE ViewsContent');
+						    alasql('CREATE TABLE Folders');
+						    alasql('CREATE TABLE FoldersContent');
+
+						    alasql.tables.Elements.data = dataElements;
+						    alasql.tables.Properties.data = dataProperties;
+						    alasql.tables.Relationships.data = dataRelationships;
+						    alasql.tables.Views.data = dataViews;
+						    alasql.tables.ViewsContent.data = dataViewsContent;
+						    alasql.tables.Folders.data = dataFolders;
+						    alasql.tables.FoldersContent.data = dataFoldersContent;
+						</script> 
+						</div>
+			  </div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">imageMapResize();</script>
+</body>
+</html>
